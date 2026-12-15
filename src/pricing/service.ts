@@ -44,6 +44,8 @@ export async function setPriceOverride(
     const override = input.priceMyr === null ? null : money(input.priceMyr);
     if (override !== null && override.lte(0)) throw unprocessable('INVALID_PRICE', 'price must be positive');
     const newEffective = effectivePrice(v.computedPriceMyr, override);
+    const listing = await tx.listing.findUniqueOrThrow({ where: { id: v.listingId } });
+    const wasViolated = listing.constraintStatus === 'VIOLATED';
 
     const rules = CHANNEL_RULES[v.channel];
     const others = await tx.variation.findMany({
@@ -56,7 +58,12 @@ export async function setPriceOverride(
       skuCount: others.length + 1,
       pricesSen: [...otherSen, toSen(newEffective)],
     });
-    if (violations.length > 0) {
+    // A listing already broken by a cost change may need several prices fixed, one at a time: accept
+    // a step that leaves fewer conflicting price pairs. It stays HELD (nothing is pushed) until it is valid.
+    const maxRatio = rules.maxPriceRatio;
+    const conflicts = (sen: number) => (maxRatio === null ? 0 : otherSen.filter((o) => Math.max(o, sen) > maxRatio * Math.min(o, sen)).length);
+    const improves = wasViolated && conflicts(toSen(newEffective)) < conflicts(toSen(v.effectivePriceMyr));
+    if (violations.length > 0 && !improves) {
       const range = allowedPriceRange(rules, otherSen);
       throw unprocessable('LISTING_LIMIT_VIOLATION', violations.map((x) => x.message).join('; '), {
         violations,
@@ -67,7 +74,7 @@ export async function setPriceOverride(
       });
     }
 
-    const updated = await tx.variation.update({
+    await tx.variation.update({
       where: { id: v.id },
       data: {
         overridePriceMyr: override,
@@ -78,8 +85,12 @@ export async function setPriceOverride(
         priceSyncStatus: isMarketplace(v.channel) ? 'PENDING' : 'NOT_SYNCED',
       },
     });
-    await queuePush(tx, v.id, v.channel);
-    return updated;
+    // clears the VIOLATED flag when this price fixed the listing, or keeps its pushes HELD
+    if (await revalidateListing(tx, v.listingId)) {
+      if (wasViolated) await releaseHeldPushes(tx, v.listingId);
+      else await queuePush(tx, v.id, v.channel);
+    }
+    return tx.variation.findUniqueOrThrow({ where: { id: v.id } });
   });
 }
 
@@ -136,15 +147,18 @@ export async function repriceProducts(db: Db, providerProductIds: string[], cfg?
   for (const listingId of listingIds) {
     const ok = await revalidateListing(db, listingId);
     if (!ok) violatedListings.push(listingId);
-    else {
-      const pending = await db.variation.findMany({ where: { listingId, priceSyncStatus: { in: ['PENDING', 'HELD'] } } });
-      for (const p of pending) {
-        await db.variation.update({ where: { id: p.id }, data: { priceSyncStatus: 'PENDING' } });
-        await queuePush(db, p.id, p.channel);
-      }
-    }
+    else await releaseHeldPushes(db, listingId);
   }
   return { changed, violatedListings };
+}
+
+/** Queues every waiting price of a valid listing, including those held while it was VIOLATED. */
+async function releaseHeldPushes(db: DbOrTx, listingId: string): Promise<void> {
+  const waiting = await db.variation.findMany({ where: { listingId, priceSyncStatus: { in: ['PENDING', 'HELD'] } } });
+  for (const v of waiting) {
+    await db.variation.update({ where: { id: v.id }, data: { priceSyncStatus: 'PENDING' } });
+    await queuePush(db, v.id, v.channel);
+  }
 }
 
 /** Re-checks a listing against its channel limits; flags it and holds pushes when it fails. */

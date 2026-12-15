@@ -30,6 +30,7 @@ describe('Shopee signing', () => {
     expect(mapShopeeOrderStatus('UNPAID')).toBe('UNPAID');
     expect(mapShopeeOrderStatus('READY_TO_SHIP')).toBe('PAID');
     expect(mapShopeeOrderStatus('CANCELLED')).toBe('CANCELLED');
+    expect(mapShopeeOrderStatus('IN_CANCEL')).toBe('UNPAID'); // buyer asked to cancel: do not start buying
     expect(mapShopeeOrderStatus('COMPLETED')).toBe('COMPLETED');
     expect(mapShopeeOrderStatus('SOMETHING_NEW')).toBe('UNPAID');
   });
@@ -69,5 +70,34 @@ describe('Lazada signing', () => {
   it('parses pushes', () => {
     expect(parseLazadaPush({ message_type: 0, data: { trade_order_id: 77, order_status: 'pending' } })).toMatchObject({ kind: 'ORDER', externalOrderId: '77' });
     expect(parseLazadaPush({ message_type: 10, data: { reverse_order_id: 5, trade_order_id: 77 } })).toMatchObject({ kind: 'REFUND', externalRefundId: '5' });
+  });
+});
+
+describe('Lazada orders with some lines already cancelled', () => {
+  const client = (statuses: string[]) => {
+    const line = (id: number, status: string) => ({ order_item_id: id, sku: 'CN-D-1GB-4D', sku_id: 9, paid_price: '17.28', item_price: '17.28', status });
+    const fetchImpl = (async (url: any) =>
+      new Response(
+        JSON.stringify({
+          code: '0',
+          data: String(url).includes('/order/items/get')
+            ? statuses.map((s, i) => line(i + 1, s))
+            : { order_id: 77, statuses: [...new Set(statuses)], price: '34.56', created_at: '2026-12-01 10:00:00 +0800', updated_at: '2026-12-01 10:00:00 +0800' },
+        }),
+      )) as typeof fetch;
+    return new LazadaClient({ baseUrl: 'https://x', appKey: 'k', appSecret: 's', accessToken: 't' } as any, fetchImpl as any);
+  };
+
+  it('only the live lines become eSIMs to buy', async () => {
+    const o = await client(['canceled', 'pending']).getOrder('77');
+    expect(o!.state).toBe('PAID');
+    expect(o!.items).toHaveLength(1);
+    expect(o!.items[0]).toMatchObject({ quantity: 1, externalOrderItemIds: ['2'] });
+  });
+
+  it('a fully cancelled order keeps its lines and is CANCELLED', async () => {
+    const o = await client(['canceled', 'canceled']).getOrder('77');
+    expect(o!.state).toBe('CANCELLED');
+    expect(o!.items[0]!.quantity).toBe(2);
   });
 });

@@ -205,10 +205,41 @@ describe('#19 the provider changes a cost so a Shopee listing would break 7×', 
       const v = await variation('SHOPEE');
       expect(v.listing.constraintStatus).toBe('VIOLATED');
       // the admin keeps the old selling price on Shopee (accepting a loss on this SKU)
-      expect((await setPrice(v.id, '17.28')).status).toBe(200);
-      await repriceProducts(h.db, [v.providerProductId]);
+      expect((await setPrice(v.id, '18.00')).status).toBe(200);
+      await h.work();
+      const after = await variation('SHOPEE');
+      expect(after.listing.constraintStatus).toBe('OK');
+      expect(after.priceSyncStatus).toBe('SYNCED');
+      expect(h.fakes.shopee.priceUpdates.map((u) => u.priceMyr)).toEqual(['18.00']);
+    } finally {
+      const back = await syncCatalogue(h.db, raw);
+      await repriceProducts(h.db, back.changedProductIds);
+    }
+  });
+
+  it('two prices break the listing: the admin can fix them one at a time; nothing is pushed until it is valid', async () => {
+    const raw = loadCatalogueFile() as Array<Record<string, unknown>>;
+    const a = await variation('SHOPEE');
+    const b = await variation('SHOPEE', 'CN-D-1GB-5D');
+    expect(b.listingId).toBe(a.listingId);
+    const costs: Record<string, number> = { [a.providerProduct.productCode]: 100, [b.providerProduct.productCode]: 90 };
+    try {
+      const sync = await syncCatalogue(h.db, raw.map((p) => (costs[String(p.productCode)] ? { ...p, netPrice: costs[String(p.productCode)] } : p)));
+      await repriceProducts(h.db, sync.changedProductIds);
+      await h.work();
+      // first fix: still not valid (b is too high), but better than before -> accepted and held
+      const first = await setPrice(a.id, '18.00');
+      expect(first.status).toBe(200);
+      expect(first.body.priceSyncStatus).toBe('HELD');
+      // making it worse is still refused
+      expect((await setPrice(b.id, '9999.00')).status).toBe(422);
+      await h.work();
+      expect(h.fakes.shopee.priceUpdates).toHaveLength(0);
+      // second fix: valid again -> both prices go out
+      expect((await setPrice(b.id, '22.00')).status).toBe(200);
       await h.work();
       expect((await variation('SHOPEE')).listing.constraintStatus).toBe('OK');
+      expect(h.fakes.shopee.priceUpdates.map((u) => u.priceMyr).sort()).toEqual(['18.00', '22.00']);
     } finally {
       const back = await syncCatalogue(h.db, raw);
       await repriceProducts(h.db, back.changedProductIds);

@@ -56,5 +56,7 @@ export function syncSettlementHandler(db: Db, marketplaces: Marketplaces) {
     const { orderId } = job.payload as { orderId: string };
     const r = await syncSettlement(db, marketplaces, orderId);
     if (!r.updated && r.reason === 'not available yet') throw new RetryLater(6 * 3600_000, 'settlement not available yet');
+    // stored, but the money is not released yet: look again until the figures are final
+    if (r.updated && !r.final) throw new RetryLater(6 * 3600_000, 'settlement not final yet');
   };
 }

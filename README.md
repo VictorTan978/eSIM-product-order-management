@@ -11,7 +11,7 @@ A TypeScript + Prisma backend that does six things:
 
 The brief is in [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md) and the provider API in [docs/provider-api.md](docs/provider-api.md).
 
-**What is here:** an HTTP API (Fastify), a background job worker, a seed, scripts, and 191 tests (unit + integration against a real Postgres). There is no UI, which the brief allows.
+**What is here:** an HTTP API (Fastify), a background job worker, a seed, scripts, and 195 tests (unit + integration against a real Postgres). There is no UI, which the brief allows.
 
 **External systems:** no live credentials exist for the provider, Shopee or Lazada. Each one therefore has a real signed HTTP client written to its docs, plus an in-process **fake** used by the seed, the demo and the tests.
 
@@ -55,6 +55,14 @@ npm run demo                      # end-to-end walk-through: Shopee order -> 3 e
 npm run report                    # the two reports
 npm test                          # unit + integration tests (needs the Docker Postgres)
 ```
+
+With `npm run dev` running, place an order yourself:
+
+```bash
+curl -X POST http://localhost:3000/orders -H "Idempotency-Key: my-first-order" -H "Content-Type: application/json" -d '{"buyerEmail":"buyer@example.com","items":[{"sku":"CN-D-1GB-4D","quantity":2}]}'
+```
+
+A few seconds later `GET /orders/<orderId>/esims` shows two delivered eSIMs with their QR codes. In fake mode the server also plays the provider and sends the signed "issued" webhooks.
 
 ### Environment variables
 
@@ -393,11 +401,11 @@ Lazada push / poll ───┘                                                 
 
 | Response | What we do |
 |---|---|
-| `0000` / `1000` accepted | Wait for the webhook |
+| `0000` accepted, or `5000` (this key is still processing) | Wait for the webhook |
 | timeout, `2000`, unknown error, `0429` | Retry later **with the same key**. The provider dedupes it, so no second eSIM |
 | `2003` / `2004` token expired | Refresh the token once (cached in the DB), then retry |
 | `4010` balance too low | **Pause all purchases** without spending keys. An admin resumes them after topping up |
-| `4001` / `4009` / `4013` | The unit is FAILED and flagged for a refund |
+| `4001` / `4009` / `4013` | The unit is FAILED, the order shows `FAILED` / `PARTIALLY_FAILED`, an alert is logged, and the buyer is owed a refund |
 
 3. **Webhook `eventType=1`.** The signature is verified (md5 over sorted keys), the event stored and deduplicated, and the reply is always exactly `{"code":"0000","msg":"success"}`. Then:
    - **Success:** a *conditional* update CREATED/SUBMITTED → ISSUED stores the ICCID and QR code, and queues delivery. A duplicate webhook, or a webhook that arrives before our create call returns, changes nothing.
@@ -431,7 +439,7 @@ Lazada push / poll ───┘                                                 
 - **Pricing config.** `POST /admin/pricing-config` creates a new version and recomputes every price that has no override.
 - **Catalogue sync.** `POST /admin/catalogue/sync` re-reads the catalogue and reprices products whose cost changed.
   - If a new cost makes a Shopee listing break 7×, the listing is marked `VIOLATED` and its pushes are `HELD`.
-  - An admin then overrides a price or regroups. Lazada and the website still update.
+  - An admin then fixes it with overrides, one price at a time: each step must leave fewer conflicting prices, and nothing is pushed until the listing is valid again. The held prices are then sent. Lazada and the website still update.
 
 ---
 
@@ -501,7 +509,7 @@ profit = revenue (what the channel pays us, refunds already deducted)
 | Lazada | sum of the order's finance transactions (item price, commission, payment fee, reversals) | when the transactions settle |
 
 - **Before the platform's figures arrive**, marketplace revenue is *estimated* as the amount paid minus refunds, and profit is marked `PROVISIONAL`.
-- **When the order completes**, the settlement is fetched and **replaces** the estimate, keyed by platform references, so re-syncing never double counts.
+- **When the order completes**, the settlement is fetched and **replaces** the estimate, keyed by platform references, so re-syncing never double counts. If the money is not released yet, it is fetched again every 6 hours until it is final.
 - **Profit is `FINAL`** once the settlement is final, every provider credit is recorded, and every eSIM is settled (delivered, refunded or cancelled). A website order still being fulfilled, or with a failed eSIM not yet refunded, stays `PROVISIONAL`.
 - **Sources in the API.** `GET /orders/:id/profit` names the source of each number.
 
@@ -521,9 +529,9 @@ Both are available as `GET /reports/…` and `npm run report`.
 ## 8. Tests
 
 ```bash
-npm test                  # everything (191 tests, ~15 s)
-npm run test:unit         # 121 tests, no database, milliseconds
-npm run test:integration  # 70 scenario tests against the Docker Postgres (schema "test")
+npm test                  # everything (195 tests, ~15 s)
+npm run test:unit         # 123 tests, no database, milliseconds
+npm run test:integration  # 72 scenario tests against the Docker Postgres (schema "test")
 ```
 
 The tests come in two layers, as planned.
@@ -645,6 +653,8 @@ Admin and report routes need the `x-admin-key` header; `x-admin-user` records wh
 
 - **Arrays in the webhook signature.** The provider doc does not say how arrays are flattened for signing. I assumed index paths (`data.data[0].iccid`), skipping null and empty values. The rule is in one function (`src/provider/signature.ts`).
 - **What the provider charges for.** The cost counts eSIMs that were *issued*. An attempt that definitely failed costs nothing; an issued eSIM always costs its `netPrice`.
+- **The catalogue is read from `provider-products.json`**, which the brief gives as the full `products/list` response. Going live means swapping the loader for the paginated API call; the sync itself does not change.
+- **"Before activation"** means the provider still reports `NOTACTIVE`. An eSIM that is installed but has never connected has used no days, so it is suggested at 100 %.
 - **Card features are not in the catalogue.** It has no `cardType`, `mccList` or `lastModifiedTime`. Termination is therefore attempted, and "not supported" is tolerated. Change detection uses a content hash.
 - **Activation and validity.** Every product is `AUTO_ACTIVATE` with 60-day validity, so no start date is sent.
 - **HK & Macau 100GB/day** is listed as "100GB" (not "Unlimited") and grouped with the Unlimited family.
@@ -652,12 +662,16 @@ Admin and report routes need the `x-admin-key` header; `x-admin-user` records wh
 
 **Shopee and Lazada**
 
+- **Orders being cancelled are not bought.** Shopee `IN_CANCEL` starts no purchase, and cancelled lines of a Lazada order are skipped.
+- **Refunds arrive by push only** (the brief says callbacks). Orders also have a poll; a return poll is a next step.
+- **Access tokens** for Shopee and Lazada come from `.env`. They expire, so going live needs a token-refresh job.
 - **Push codes.** Shopee push code 3 is order status and code 29 is return update. Lazada `message_type` 0 is trade order and 10 is reverse order. Verify these against the console before going live.
 - **Digital delivery** is reported as Shopee `ship_order` and Lazada `/order/sof/delivered`. Both depend on the shop's product category and should be confirmed.
 - **Marketplace refund amounts** are taken as reported and split over the refunded eSIMs by price.
 
 **Money and pricing**
 
+- **`POST /orders` and the order routes are called by the website's own backend**, which signs buyers in. They carry no buyer login themselves and must not be exposed publicly.
 - **The website takes payment** before calling `POST /orders`; a payment stub is used. The gateway fee is 3 % (configurable).
 - **FX.** One USD→MYR rate (4.00) is stored per purchase. Provider credits use the purchase's rate.
 - **Rounding** is half-up to 2 decimals. The brief's example prices are exactly cost × 6, so no other rounding rule was needed.

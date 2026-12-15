@@ -27,15 +27,16 @@ export interface ShopeeConfig {
 
 /** Shopee push codes we handle (Open Platform push mechanism). */
 export const SHOPEE_PUSH_ORDER_STATUS = 3;
-export const SHOPEE_PUSH_RETURN_UPDATE = 29; // assumption: return/refund status push; also reconciled by polling
+export const SHOPEE_PUSH_RETURN_UPDATE = 29; // assumption: return/refund status push
 
-const PAID_STATES = new Set(['READY_TO_SHIP', 'PROCESSED', 'RETRY_SHIP', 'SHIPPED', 'TO_CONFIRM_RECEIVE', 'IN_CANCEL']);
+const PAID_STATES = new Set(['READY_TO_SHIP', 'PROCESSED', 'RETRY_SHIP', 'SHIPPED', 'TO_CONFIRM_RECEIVE']);
 
 export function mapShopeeOrderStatus(status: string): ChannelOrderState {
   if (status === 'UNPAID') return 'UNPAID';
   if (status === 'CANCELLED') return 'CANCELLED';
   if (status === 'COMPLETED' || status === 'TO_RETURN') return 'COMPLETED';
   if (PAID_STATES.has(status)) return 'PAID';
+  // IN_CANCEL: the buyer asked to cancel. Start no purchase; CANCELLED or READY_TO_SHIP follows.
   return 'UNPAID'; // unknown: do not fulfil
 }
 

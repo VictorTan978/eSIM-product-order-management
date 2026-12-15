@@ -117,7 +117,7 @@ async function createItems(tx: Tx, orderId: string, input: IncomingOrder) {
       include: { providerProduct: { include: { destination: true } } },
     });
     if (!variation) {
-      // Unknown SKU: keep the order (so it is visible) but it cannot be fulfilled automatically.
+      // Unknown SKU: nothing is stored; the sync job fails and shows up in GET /admin/jobs.
       throw unprocessable('UNKNOWN_SKU', `no ${input.channel} variation with SKU ${it.sellerSku}`);
     }
     const p = variation.providerProduct;

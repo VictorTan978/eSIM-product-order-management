@@ -143,6 +143,20 @@ describe('#20 profit per order', () => {
     expect(await get(`/orders/${order.id}/profit`)).toMatchObject({ revenueMyr: '15.55', costMyr: '11.52', profitMyr: '4.03', profitState: 'FINAL' });
   });
 
+  it('a settlement that is not final yet is fetched again later, until the money is released', async () => {
+    const order = await deliveredMarketplaceOrder('SHOPEE', 'SHP-PENDING-ESCROW', 1);
+    const s = (final: boolean, net: string) => ({ final, netPayoutMyr: net, lines: [{ type: 'PAYOUT' as const, externalRef: 'escrow:amount', amountMyr: net }], raw: {} });
+    h.fakes.shopee.putSettlement('SHP-PENDING-ESCROW', s(false, '15.10'));
+    await h.marketplaceOrder('SHOPEE', 'SHP-PENDING-ESCROW', [{ sku: SKU, quantity: 1 }], 'COMPLETED');
+    await h.push('SHOPEE', h.fakes.shopee.orderPush('SHP-PENDING-ESCROW', 'COMPLETED', 1_900_000_001));
+    await h.work({ includeDelayed: false });
+    expect(await get(`/orders/${order.id}/profit`)).toMatchObject({ revenueMyr: '15.10', profitState: 'PROVISIONAL' });
+
+    h.fakes.shopee.putSettlement('SHP-PENDING-ESCROW', s(true, '15.00'));
+    await h.work(); // the re-check, scheduled for later
+    expect(await get(`/orders/${order.id}/profit`)).toMatchObject({ revenueMyr: '15.00', profitState: 'FINAL' });
+  });
+
   it('a settlement whose lines do not add up is refused (not silently stored)', async () => {
     const order = await deliveredMarketplaceOrder('LAZADA', 'LZD-BAD', 1);
     h.fakes.lazada.putSettlement('LZD-BAD', { final: true, netPayoutMyr: '99.00', lines: [{ type: 'ITEM_PRICE', externalRef: 'txn:1', amountMyr: '17.28' }], raw: {} });

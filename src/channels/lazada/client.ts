@@ -117,7 +117,10 @@ export class LazadaClient implements MarketplaceAdapter {
   async getOrder(orderId: string): Promise<ChannelOrder | null> {
     const o = await this.call<LazadaOrder>('GET', '/order/get', { order_id: orderId });
     if (!o?.order_id) return null;
-    const lines = await this.call<LazadaOrderItem[]>('GET', '/order/items/get', { order_id: orderId });
+    const all = await this.call<LazadaOrderItem[]>('GET', '/order/items/get', { order_id: orderId });
+    // Lines cancelled before we first see the order must not be bought (all cancelled = keep them, the order is CANCELLED).
+    const live = all.filter((l) => !/^cancell?ed$/i.test(l.status));
+    const lines = live.length > 0 ? live : all;
     // Lazada returns one line per unit; group them by SKU into items with quantity.
     const bySku = new Map<string, LazadaOrderItem[]>();
     for (const l of lines) bySku.set(l.sku, [...(bySku.get(l.sku) ?? []), l]);
@@ -136,7 +139,7 @@ export class LazadaClient implements MarketplaceAdapter {
         unitPriceMyr: Number(ls[0]!.paid_price).toFixed(2),
         externalOrderItemIds: ls.map((l) => String(l.order_item_id)),
       })),
-      raw: { order: o, items: lines },
+      raw: { order: o, items: all },
     };
   }
 
