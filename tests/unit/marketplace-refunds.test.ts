@@ -112,6 +112,23 @@ describe('Lazada refunds', () => {
     expect((await lazada(detail(line(11, 'CN-D-1GB-4D', '17.28', status))).client.getRefund('5'))!.state).toBe(state);
   });
 
+  it('accepts one eSIM and rejects the other: only the accepted one is refunded, at its own amount', async () => {
+    for (const refused of ['REQUEST_REJECT', 'REQUEST_CANCEL']) {
+      const r = await lazada(detail(line(11, 'CN-D-1GB-4D', '17.28', 'REFUND_SUCCESS'), line(12, 'CN-D-1GB-4D', '17.28', refused))).client.getRefund('5');
+      expect(r).toMatchObject({ state: 'ACCEPTED', refundAmountMyr: '17.28', items: [{ sellerSku: 'CN-D-1GB-4D', quantity: 1, externalOrderItemIds: ['11'] }] });
+    }
+  });
+
+  it('one eSIM accepted, the other not decided yet: wait, do not revoke either', async () => {
+    const r = await lazada(detail(line(11, 'CN-D-1GB-4D', '17.28', 'REFUND_SUCCESS'), line(12, 'CN-D-1GB-4D', '17.28', 'REQUEST_INITIATE'))).client.getRefund('5');
+    expect(r).toMatchObject({ state: 'REQUESTED', refundAmountMyr: '34.56', items: [{ quantity: 2, externalOrderItemIds: ['11', '12'] }] });
+  });
+
+  it('every eSIM refused: the refund is rejected and keeps its lines', async () => {
+    const r = await lazada(detail(line(11, 'CN-D-1GB-4D', '17.28', 'REQUEST_REJECT'), line(12, 'CN-D-1GB-4D', '17.28', 'REQUEST_CANCEL'))).client.getRefund('5');
+    expect(r).toMatchObject({ state: 'REJECTED', items: [{ quantity: 2, externalOrderItemIds: ['11', '12'] }] });
+  });
+
   it('accepting sends only the refunded order lines', async () => {
     const { client, calls } = lazada({ code: '0', data: {} });
     await client.acceptRefund(refund({ externalRefundId: '5', items: [{ sellerSku: 'CN-D-1GB-4D', quantity: 1, externalOrderItemIds: ['12'] }] }));

@@ -11,7 +11,7 @@ A TypeScript + Prisma backend that does six things:
 
 The brief is in [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md) and the provider API in [docs/provider-api.md](docs/provider-api.md).
 
-**What is here:** an HTTP API (Fastify), a background job worker, a seed, scripts, and 240 tests (unit + integration against a real Postgres). There is no UI, which the brief allows.
+**What is here:** an HTTP API (Fastify), a background job worker, a seed, scripts, and 246 tests (unit + integration against a real Postgres). There is no UI, which the brief allows.
 
 **External systems:** no live credentials exist for the provider, Shopee or Lazada. Each one therefore has a real signed HTTP client written to its docs, plus an in-process **fake** used by the seed, the demo and the tests.
 
@@ -469,6 +469,11 @@ The provider has no refund API. An admin asks the provider's support for a credi
   - On Shopee, which reports a quantity rather than specific units, the system picks the unit the buyer is least likely to be using: not delivered first, then not activated.
   - On Lazada each unit has its own `order_item_id`.
 
+**When the platform decides differently from the request**, we follow it until the refund is approved:
+
+- Lazada can accept one eSIM and refuse another in the same request. Only the accepted one is revoked; the refused one keeps working. While any eSIM is undecided, none is revoked.
+- If the final amount differs from the requested one, the final amount is recorded.
+
 **On approval:**
 
 - the unit becomes `REFUNDED` and `revokedAt` is set;
@@ -526,9 +531,9 @@ Both are available as `GET /reports/…` and `npm run report`.
 ## 8. Tests
 
 ```bash
-npm test                  # everything (240 tests, ~15 s)
-npm run test:unit         # 155 tests, no database, milliseconds
-npm run test:integration  # 85 scenario tests against the Docker Postgres (schema "test")
+npm test                  # everything (246 tests, ~15 s)
+npm run test:unit         # 158 tests, no database, milliseconds
+npm run test:integration  # 88 scenario tests against the Docker Postgres (schema "test")
 ```
 
 The tests come in two layers, as planned.
@@ -579,6 +584,7 @@ Integration tests are production scenarios run through the real HTTP layer (`fas
 | 20 | Profit: website, Shopee escrow (with a refund, not counted twice), Lazada transactions, reports | profit |
 | 21 | The brief's 3 refund cases (before activation, after use, 1 of 3) on **each** of the 3 channels: 9 tests | refunds |
 | 22 | Shopee / Lazada rejects a refund, or is down when the admin approves → the eSIM keeps working | refunds |
+| 23 | Lazada accepts 1 eSIM and refuses another in one request → only the accepted one is revoked; the platform's final amount is recorded | refunds |
 | – | Database constraints: second live attempt, CHECKs, duplicate order, product twice on a channel | profit |
 
 **Bugs these tests found:**
@@ -586,6 +592,7 @@ Integration tests are production scenarios run through the real HTTP layer (`fas
 - **A real race in website refund retries.** The same request sent twice at once returned 409 instead of the same refund.
 - **A CHECK constraint that let NULL through.** `x = y` is NULL, not false, when `x` is NULL. It was fixed in a follow-up migration.
 - **A nondeterministic unit choice in Shopee partial refunds.** Units were loaded without an order, so a tie could pick either unit. It showed as a test that failed about 1 run in 8.
+- **A Lazada refund that was only partly accepted.** Every eSIM in the request was revoked, including the one Lazada refused.
 
 CI (`.github/workflows/ci.yml`) runs, in order:
 

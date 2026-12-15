@@ -499,3 +499,66 @@ describe('#22 a marketplace refund that does not go through', () => {
     expect(await qrStatus(unitId)).toBe(410);
   });
 });
+
+describe('#23 the marketplace decides differently from what the buyer asked', () => {
+  it('Lazada: the buyer returns 2 of 3 eSIMs, Lazada accepts 1 and rejects 1: only the accepted eSIM is revoked', async () => {
+    const { order, units } = await deliveredMarketplaceOrder('LAZADA', 'LZD-MIX', DAY_PASS, 3);
+    const [accepted, rejected, untouched] = units;
+    const sync = async (state: ChannelRefund['state'], refundAmountMyr: string, lines: typeof units, at: number) => {
+      const ids = lines.map((u) => u.externalOrderItemId!);
+      h.fakes.lazada.putRefund(channelRefund({ externalRefundId: 'REV-MIX', externalOrderId: 'LZD-MIX', state, refundAmountMyr, items: [{ sellerSku: DAY_PASS, quantity: ids.length, externalOrderItemIds: ids }] }));
+      await h.push('LAZADA', h.fakes.lazada.refundPush('REV-MIX', 'LZD-MIX', state, at));
+      await h.work();
+    };
+    await sync('REQUESTED', '34.56', [accepted!, rejected!], 1_800_000_000);
+    expect(await h.db.refundItem.count()).toBe(2);
+
+    await sync('ACCEPTED', '17.28', [accepted!], 1_800_000_100);
+    await sync('ACCEPTED', '17.28', [accepted!], 1_800_000_200); // replayed
+
+    expect(await qrStatus(accepted!.id)).toBe(410);
+    expect(await qrStatus(rejected!.id)).toBe(200);
+    expect(await qrStatus(untouched!.id)).toBe(200);
+    expect((await unitsOf(h.db, order.id)).map((u) => u.status)).toEqual(['REFUNDED', 'DELIVERED', 'DELIVERED']);
+    const refund = await h.db.refund.findFirstOrThrow({ include: { items: true } });
+    expect(refund.items.map((i) => i.esimUnitId)).toEqual([accepted!.id]);
+    expect(refund.buyerRefundMyr.toFixed(2)).toBe('17.28');
+    expect((await profit(order.id)).buyerRefundMyr).toBe('17.28');
+
+    // the rejected eSIM is free: a new request for it is accepted
+    h.fakes.lazada.putRefund(channelRefund({ externalRefundId: 'REV-AGAIN', externalOrderId: 'LZD-MIX', items: [{ sellerSku: DAY_PASS, quantity: 1, externalOrderItemIds: [rejected!.externalOrderItemId!] }] }));
+    await h.push('LAZADA', h.fakes.lazada.refundPush('REV-AGAIN', 'LZD-MIX', 'REQUESTED', 1_800_000_300));
+    await h.work();
+    expect(await h.db.refundItem.count({ where: { activeUnitId: rejected!.id } })).toBe(1);
+  });
+
+  it('Lazada rejects one eSIM before the admin decides: approving accepts and revokes only the other', async () => {
+    const { units } = await deliveredMarketplaceOrder('LAZADA', 'LZD-MIX2', DAY_PASS, 2);
+    const ids = units.map((u) => u.externalOrderItemId!);
+    const put = async (refundAmountMyr: string, lines: string[], at: number) => {
+      h.fakes.lazada.putRefund(channelRefund({ externalRefundId: 'REV-M2', externalOrderId: 'LZD-MIX2', refundAmountMyr, items: [{ sellerSku: DAY_PASS, quantity: lines.length, externalOrderItemIds: lines }] }));
+      await h.push('LAZADA', h.fakes.lazada.refundPush('REV-M2', 'LZD-MIX2', 'REQUESTED', at));
+      await h.work();
+    };
+    await put('34.56', ids, 1_800_000_000);
+    await put('17.28', [ids[1]!], 1_800_000_100);
+    const accept = vi.spyOn(h.fakes.lazada, 'acceptRefund');
+    const refund = await h.db.refund.findFirstOrThrow();
+    const approved = await post(`/admin/refunds/${refund.id}/approve`);
+    expect(approved.body.buyerRefundMyr).toBe('17.28');
+    expect(accept.mock.calls[0]![0].items).toEqual([{ sellerSku: DAY_PASS, quantity: 1, externalOrderItemIds: [ids[1]] }]);
+    accept.mockRestore();
+    expect(await qrStatus(units[0]!.id)).toBe(200);
+    expect(await qrStatus(units[1]!.id)).toBe(410);
+  });
+
+  it('Shopee settles on a smaller amount than requested: the final amount is recorded', async () => {
+    const { order } = await deliveredMarketplaceOrder('SHOPEE', 'SHP-LESS', DAY_PASS, 1);
+    for (const [state, refundAmountMyr, at] of [['REQUESTED', '17.28', 1_800_000_000], ['ACCEPTED', '10.00', 1_800_000_100]] as const) {
+      h.fakes.shopee.putRefund(channelRefund({ externalRefundId: 'RET-LESS', externalOrderId: 'SHP-LESS', state, refundAmountMyr, items: [{ sellerSku: DAY_PASS, quantity: 1, externalOrderItemIds: [] }] }));
+      await h.push('SHOPEE', h.fakes.shopee.refundPush('RET-LESS', 'SHP-LESS', state, at));
+      await h.work();
+    }
+    expect((await profit(order.id)).buyerRefundMyr).toBe('10.00');
+  });
+});

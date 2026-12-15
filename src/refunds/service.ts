@@ -83,12 +83,18 @@ async function createRefund(
   });
 }
 
+/** Serialises an admin's decision with a marketplace update of the same refund. */
+async function lockRefund(tx: Tx, refundId: string) {
+  await tx.$queryRaw`SELECT "id" FROM "Refund" WHERE "id" = ${refundId} FOR UPDATE`;
+}
+
 /**
  * Approves a refund: the buyer gets their money back (website: PSP refund stub; marketplaces: the
  * platform pays) and every refunded eSIM is revoked, so it is never delivered or shown again.
  * eSIMs we never paid the provider for get a provider credit of 0 recorded automatically.
  */
 async function approveInTx(tx: Tx, refundId: string, by: string, amounts?: Array<{ refundItemId: string; buyerAmountMyr: DecimalLike }>) {
+  await lockRefund(tx, refundId);
   const refund = await tx.refund.findUniqueOrThrow({ where: { id: refundId }, include: { items: true } });
   if (refund.status === 'APPROVED' || refund.status === 'COMPLETED') return refund;
   if (refund.status !== 'REQUESTED') throw conflict('REFUND_NOT_PENDING', `refund is ${refund.status.toLowerCase()}`);
@@ -445,7 +451,10 @@ export async function upsertChannelRefund(deps: RefundDeps, channel: 'SHOPEE' | 
           usageAtRefund: (p.providerStatus ?? 'NOTACTIVE') === 'NOTACTIVE' ? 'UNUSED' : 'PARTIALLY_USED',
         })),
       });
+    } else if (r.state === 'REQUESTED' || r.state === 'ACCEPTED') {
+      refund = await applyPlatformUpdate(tx, refund.id, r);
     }
+
     if (refund.status === 'REQUESTED' && r.state === 'ACCEPTED') {
       await approveInTx(tx, refund.id, `${channel.toLowerCase()}-platform`);
     } else if (refund.status === 'REQUESTED' && (r.state === 'REJECTED' || r.state === 'CANCELLED')) {
@@ -456,6 +465,35 @@ export async function upsertChannelRefund(deps: RefundDeps, channel: 'SHOPEE' | 
   }, { timeout: 20_000 });
   if (result.status === 'APPROVED' || result.status === 'COMPLETED') await terminateRefunded(deps, result.id);
   return result;
+}
+
+/**
+ * The platform's view of a refund can change until it is decided: it may refuse some of the eSIMs, or
+ * settle on another amount. While our refund is still REQUESTED, follow it: eSIMs no longer in the
+ * refund are released (they keep working) and the platform's latest amount is split over the rest.
+ */
+async function applyPlatformUpdate(tx: Tx, refundId: string, r: ChannelRefund) {
+  await lockRefund(tx, refundId);
+  const refund = await tx.refund.findUniqueOrThrow({
+    where: { id: refundId },
+    include: { items: { include: { esimUnit: { include: { orderItem: true } } }, orderBy: { id: 'asc' } } },
+  });
+  if (refund.status !== 'REQUESTED') return refund; // already decided: a replay changes nothing
+
+  // Lazada names the exact eSIMs; Shopee only gives a quantity, so the eSIMs picked at first are kept
+  const named = new Set(r.items.flatMap((i) => i.externalOrderItemIds));
+  const kept = refund.items.filter((i) => named.size === 0 || named.has(i.esimUnit.externalOrderItemId ?? ''));
+  if (kept.length === 0) throw unprocessable('REFUND_ITEMS_MISMATCH', `refund ${r.externalRefundId} no longer matches any of its eSIMs`);
+  await tx.refundItem.deleteMany({ where: { refundId, id: { notIn: kept.map((i) => i.id) } } });
+
+  const amounts = allocate(r.refundAmountMyr, kept.map((i) => i.esimUnit.orderItem.unitPriceMyr));
+  for (const [n, item] of kept.entries()) {
+    await tx.refundItem.update({ where: { id: item.id }, data: { buyerAmountMyr: amounts[n]! } });
+  }
+  return tx.refund.update({
+    where: { id: refundId },
+    data: { buyerRefundMyr: money(r.refundAmountMyr), rawJson: r as unknown as Prisma.InputJsonValue },
+  });
 }
 
 /**

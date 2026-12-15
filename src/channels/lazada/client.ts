@@ -179,11 +179,16 @@ export class LazadaClient implements MarketplaceAdapter {
   async getRefund(reverseOrderId: string): Promise<ChannelRefund | null> {
     const r = await this.call<LazadaReverse>('GET', '/order/reverse/return/detail/list', { reverse_order_id: reverseOrderId });
     if (!r?.reverse_order_id) return null;
-    const lines = r.reverse_order_lines ?? [];
-    const statuses = new Set(lines.map((l) => l.reverse_status));
-    const state = statuses.has('REFUND_SUCCESS') || statuses.has('REQUEST_APPROVED') ? 'ACCEPTED'
-      : statuses.has('REQUEST_REJECT') ? 'REJECTED'
-        : statuses.has('REQUEST_CANCEL') ? 'CANCELLED' : 'REQUESTED';
+    // Lazada decides per line. Refused lines are not refunded, so they are left out (unless every line
+    // was refused). ACCEPTED only once every remaining line is: an undecided eSIM must not be revoked.
+    const all = r.reverse_order_lines ?? [];
+    const open = all.filter((l) => l.reverse_status !== 'REQUEST_REJECT' && l.reverse_status !== 'REQUEST_CANCEL');
+    const lines = open.length > 0 ? open : all;
+    const accepted = (l: (typeof all)[number]) => l.reverse_status === 'REFUND_SUCCESS' || l.reverse_status === 'REQUEST_APPROVED';
+    const state = open.length > 0
+      ? open.every(accepted) ? 'ACCEPTED' : 'REQUESTED'
+      : all.some((l) => l.reverse_status === 'REQUEST_REJECT') ? 'REJECTED'
+        : all.length > 0 ? 'CANCELLED' : 'REQUESTED';
     const bySku = new Map<string, string[]>();
     for (const l of lines) bySku.set(l.seller_sku_id, [...(bySku.get(l.seller_sku_id) ?? []), String(l.trade_order_line_id)]);
     return {
