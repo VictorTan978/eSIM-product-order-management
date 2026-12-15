@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: esim
+          POSTGRES_PASSWORD: esim
+          POSTGRES_DB: esim
+        ports: ['5433:5432']
+        options: >-
+          --health-cmd "pg_isready -U esim"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: cp .env.example .env
+      - run: npm ci
+      - run: npm run build          # type check
+      - run: npx prisma migrate deploy
+      - name: schema.prisma and migrations agree (no drift)
+        env:
+          PGPASSWORD: esim
+        run: |
+          psql -h localhost -p 5433 -U esim -d esim -c 'CREATE DATABASE esim_shadow'
+          npx prisma migrate diff --from-migrations prisma/migrations --to-schema-datamodel prisma/schema.prisma \
+            --shadow-database-url "postgresql://esim:esim@localhost:5433/esim_shadow" --exit-code
+      - run: npx prisma db seed
+      - run: npm run test:unit
+      - run: npm run test:integration
+      - run: npm run demo

@@ -1,0 +1,46 @@
+{
+  "name": "esim-product-order-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Travel eSIM listing grouping, pricing, multi-channel orders, refunds and profit (Website, Shopee MY, Lazada MY).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "start": "tsx src/main.ts",
+    "build": "tsc -p tsconfig.json --noEmit",
+    "db:up": "docker compose up -d --wait",
+    "db:migrate": "prisma migrate deploy",
+    "db:migrate:dev": "prisma migrate dev",
+    "db:seed": "prisma db seed",
+    "db:reset": "prisma migrate reset --force",
+    "listings:print": "tsx scripts/print-listings.ts",
+    "listings:print:alt": "tsx scripts/print-listings.ts --alt",
+    "demo": "tsx scripts/demo.ts",
+    "report": "tsx scripts/report.ts",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "vitest run --project integration"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "fastify": "^5.12.9",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "fast-check": "^4.11.0",
+    "prisma": "6.19.3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  },
+  "allowScripts": {
+    "@prisma/client@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "esbuild@0.28.2": true,
+    "prisma@6.19.3": true
+  }
+}

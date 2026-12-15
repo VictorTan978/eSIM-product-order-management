@@ -1,0 +1,571 @@
+productCode,productName,productType,countryCodeList,netPrice,usagePeriod,validityPeriod,dataLimited,dataTotal,dataUnit,highSpeed,ruleDesc,activeType
+A-0136-ES-AU-ab2-D-13D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 13 Days (60-Day Validity),DAILY_PACK,HK|MO,6.72,13,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-4D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 4 Days (60-Day Validity),DAILY_PACK,HK|MO,4.14,4,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-5GB,[eSIM] China 5GB/3 Days (60-Day Validity),DATA_PACK,CN,4.64,3,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-20D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 20 Days (60-Day Validity),DAILY_PACK,HK|MO,18.1,20,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-30D/60D-3GB,[eSIM] Vietnam 3GB/Day 30 Days (60-Day Validity),DAILY_PACK,VN,51.16,30,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-20GB,[eSIM] Thailand 20GB/30 Days (60-Day Validity),DATA_PACK,TH,13.1,30,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-8D/60D-1GB,[eSIM] Singapore 1GB/Day 8 Days (60-Day Validity),DAILY_PACK,SG,4.58,8,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-15D/60D-1GB,[eSIM] Vietnam 1GB/Day 15 Days (60-Day Validity),DAILY_PACK,VN,10.8,15,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-50GB,[eSIM] China 50GB/10 Days (60-Day Validity),DATA_PACK,CN,34.74,10,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-11D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 11 Days (60-Day Validity),DAILY_PACK,HK|MO,10.44,11,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-18D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 18 Days (60-Day Validity),DAILY_PACK,HK|MO,37.4,18,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-4D/60D-3GB,[eSIM] Thailand 3GB/Day 4 Days (60-Day Validity),DAILY_PACK,TH,5.56,4,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-4D/60D-2GB,[eSIM] Singapore 2GB/Day 4 Days (60-Day Validity),DAILY_PACK,SG,4.1,4,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-1D/60D-1GB,[eSIM] Thailand 1GB/Day 1 Day (60-Day Validity),DAILY_PACK,TH,0.78,1,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-4D/60D-1GB,[eSIM] Vietnam 1GB/Day 4 Days (60-Day Validity),DAILY_PACK,VN,3.28,4,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-5D/60D-1GB,[eSIM] Thailand 1GB/Day 5 Days (60-Day Validity),DAILY_PACK,TH,2.94,5,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-30GB,[eSIM] Singapore 30GB/15 Days (60-Day Validity),DATA_PACK,SG,18.02,15,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-16D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 16 Days (60-Day Validity),DAILY_PACK,HK|MO,14.48,16,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-10D/60D-2GB,[eSIM] Singapore 2GB/Day 10 Days (60-Day Validity),DAILY_PACK,SG,9.82,10,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-7D/60D-2GB,[eSIM] Vietnam 2GB/Day 7 Days (60-Day Validity),DAILY_PACK,VN,9.28,7,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-4D/60D-2GB,[eSIM] China 2GB/Day 4 Days (60-Day Validity),DAILY_PACK,CN,4.94,4,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-1GB,[eSIM] Vietnam 1GB/7 Days (60-Day Validity),DATA_PACK,VN,1.52,7,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-12D/60D-1GB,[eSIM] Thailand 1GB/Day 12 Days (60-Day Validity),DAILY_PACK,TH,6.88,12,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-50GB,[eSIM] Vietnam 50GB/30 Days (60-Day Validity),DATA_PACK,VN,41.06,30,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-3D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 3 Days (60-Day Validity),DAILY_PACK,HK|MO,2.06,3,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-10GB,[eSIM] Thailand 10GB/10 Days (60-Day Validity),DATA_PACK,TH,6.38,10,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-10GB,[eSIM] Vietnam 10GB/15 Days (60-Day Validity),DATA_PACK,VN,9.86,15,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-12D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 12 Days (60-Day Validity),DAILY_PACK,HK|MO,15.52,12,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-30GB,[eSIM] Singapore 30GB/5 Days (60-Day Validity),DATA_PACK,SG,15.56,5,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-9D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 9 Days (60-Day Validity),DAILY_PACK,HK|MO,19.24,9,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-13D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 13 Days (60-Day Validity),DAILY_PACK,HK|MO,27.24,13,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-20GB,[eSIM] Hong Kong & Macau 20GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,12.76,30,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-7D/60D-3GB,[eSIM] China 3GB/Day 7 Days (60-Day Validity),DAILY_PACK,CN,11.14,7,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,1.3,30,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-4D/60D-unlimited,[eSIM] China Unlimited/Day 4 Days (60-Day Validity),DAILY_PACK,CN,12.18,4,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-3D/60D-1GB,[eSIM] Thailand 1GB/Day 3 Days (60-Day Validity),DAILY_PACK,TH,1.96,3,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-3GB,[eSIM] Vietnam 3GB/7 Days (60-Day Validity),DATA_PACK,VN,3.54,7,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-1D/60D-3GB,[eSIM] China 3GB/Day 1 Day (60-Day Validity),DAILY_PACK,CN,2.02,1,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-20D/60D-2GB,[eSIM] Thailand 2GB/Day 20 Days (60-Day Validity),DAILY_PACK,TH,18.84,20,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-7D/60D-1GB,[eSIM] Thailand 1GB/Day 7 Days (60-Day Validity),DAILY_PACK,TH,3.9,7,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-9D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 9 Days (60-Day Validity),DAILY_PACK,HK|MO,8.54,9,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-24D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 24 Days (60-Day Validity),DAILY_PACK,HK|MO,21.72,24,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-20GB,[eSIM] Thailand 20GB/3 Days (60-Day Validity),DATA_PACK,TH,9.82,3,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-20GB,[eSIM] Vietnam 20GB/5 Days (60-Day Validity),DATA_PACK,VN,15.54,5,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-5GB,[eSIM] Thailand 5GB/15 Days (60-Day Validity),DATA_PACK,TH,4.1,15,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-14D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 14 Days (60-Day Validity),DAILY_PACK,HK|MO,18.1,14,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-3D/60D-2GB,[eSIM] Thailand 2GB/Day 3 Days (60-Day Validity),DAILY_PACK,TH,3.08,3,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-5D/60D-3GB,[eSIM] China 3GB/Day 5 Days (60-Day Validity),DAILY_PACK,CN,8.04,5,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-9D/60D-2GB,[eSIM] Singapore 2GB/Day 9 Days (60-Day Validity),DAILY_PACK,SG,8.84,9,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-10GB,[eSIM] Vietnam 10GB/30 Days (60-Day Validity),DATA_PACK,VN,10.48,30,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-5GB,[eSIM] Hong Kong & Macau 5GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,3.96,15,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-25D/60D-3GB,[eSIM] Thailand 3GB/Day 25 Days (60-Day Validity),DAILY_PACK,TH,33.78,25,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-11D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 11 Days (60-Day Validity),DAILY_PACK,HK|MO,14.22,11,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-17D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 17 Days (60-Day Validity),DAILY_PACK,HK|MO,21.68,17,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-20D/60D-3GB,[eSIM] China 3GB/Day 20 Days (60-Day Validity),DAILY_PACK,CN,31.16,20,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-27D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 27 Days (60-Day Validity),DAILY_PACK,HK|MO,33.74,27,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-19D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 19 Days (60-Day Validity),DAILY_PACK,HK|MO,39.48,19,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-26D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 26 Days (60-Day Validity),DAILY_PACK,HK|MO,32.5,26,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-9D/60D-3GB,[eSIM] China 3GB/Day 9 Days (60-Day Validity),DAILY_PACK,CN,14.24,9,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-3D/60D-1GB,[eSIM] Singapore 1GB/Day 3 Days (60-Day Validity),DAILY_PACK,SG,1.96,3,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-5D/60D-unlimited,[eSIM] China Unlimited/Day 5 Days (60-Day Validity),DAILY_PACK,CN,15.24,5,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-2D/60D-2GB,[eSIM] Thailand 2GB/Day 2 Days (60-Day Validity),DAILY_PACK,TH,2.46,2,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-5GB,[eSIM] Thailand 5GB/3 Days (60-Day Validity),DATA_PACK,TH,3.28,3,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-10GB,[eSIM] Thailand 10GB/30 Days (60-Day Validity),DATA_PACK,TH,7.38,30,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-5GB,[eSIM] China 5GB/15 Days (60-Day Validity),DATA_PACK,CN,5.12,15,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-15D/60D-2GB,[eSIM] China 2GB/Day 15 Days (60-Day Validity),DAILY_PACK,CN,16.92,15,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-30GB,[eSIM] Hong Kong & Macau 30GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,13.36,3,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-7D/60D-2GB,[eSIM] Singapore 2GB/Day 7 Days (60-Day Validity),DAILY_PACK,SG,7.16,7,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-25D/60D-3GB,[eSIM] Vietnam 3GB/Day 25 Days (60-Day Validity),DAILY_PACK,VN,42.64,25,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-5GB,[eSIM] Hong Kong & Macau 5GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,4.48,30,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-29D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 29 Days (60-Day Validity),DAILY_PACK,HK|MO,26.24,29,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-5GB,[eSIM] Vietnam 5GB/7 Days (60-Day Validity),DATA_PACK,VN,5.3,7,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-4D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 4 Days (60-Day Validity),DAILY_PACK,HK|MO,9.32,4,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,1.04,7,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-25D/60D-unlimited,[eSIM] China Unlimited/Day 25 Days (60-Day Validity),DAILY_PACK,CN,75.56,25,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-6D/60D-1GB,[eSIM] Vietnam 1GB/Day 6 Days (60-Day Validity),DAILY_PACK,VN,4.62,6,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-12D/60D-2GB,[eSIM] Thailand 2GB/Day 12 Days (60-Day Validity),DAILY_PACK,TH,11.8,12,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-3D/60D-2GB,[eSIM] Singapore 2GB/Day 3 Days (60-Day Validity),DAILY_PACK,SG,3.08,3,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-7D/60D-2GB,[eSIM] China 2GB/Day 7 Days (60-Day Validity),DAILY_PACK,CN,8.04,7,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-5GB,[eSIM] China 5GB/30 Days (60-Day Validity),DATA_PACK,CN,5.24,30,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-20GB,[eSIM] Thailand 20GB/15 Days (60-Day Validity),DATA_PACK,TH,12.28,15,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-50GB,[eSIM] Singapore 50GB/3 Days (60-Day Validity),DATA_PACK,SG,22.12,3,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-12D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 12 Days (60-Day Validity),DAILY_PACK,HK|MO,25.14,12,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-3D/60D-2GB,[eSIM] China 2GB/Day 3 Days (60-Day Validity),DAILY_PACK,CN,3.7,3,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-10GB,[eSIM] China 10GB/30 Days (60-Day Validity),DATA_PACK,CN,9.38,30,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-30GB,[eSIM] China 30GB/30 Days (60-Day Validity),DATA_PACK,CN,24.98,30,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-6D/60D-3GB,[eSIM] Singapore 3GB/Day 6 Days (60-Day Validity),DAILY_PACK,SG,8.36,6,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-25D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 25 Days (60-Day Validity),DAILY_PACK,SG,51.18,25,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-9D/60D-3GB,[eSIM] Singapore 3GB/Day 9 Days (60-Day Validity),DAILY_PACK,SG,12.16,9,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-12D/60D-1GB,[eSIM] China 1GB/Day 12 Days (60-Day Validity),DAILY_PACK,CN,7.84,12,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-10D/60D-3GB,[eSIM] Thailand 3GB/Day 10 Days (60-Day Validity),DAILY_PACK,TH,13.52,10,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-5GB,[eSIM] Vietnam 5GB/10 Days (60-Day Validity),DATA_PACK,VN,5.56,10,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-1GB,[eSIM] China 1GB/3 Days (60-Day Validity),DATA_PACK,CN,1.22,3,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,3.28,30,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-8D/60D-1GB,[eSIM] Thailand 1GB/Day 8 Days (60-Day Validity),DAILY_PACK,TH,4.58,8,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-23D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 23 Days (60-Day Validity),DAILY_PACK,HK|MO,20.82,23,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-12D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 12 Days (60-Day Validity),DAILY_PACK,VN,32.58,12,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-10GB,[eSIM] Hong Kong & Macau 10GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,6.2,15,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-25D/60D-3GB,[eSIM] China 3GB/Day 25 Days (60-Day Validity),DAILY_PACK,CN,38.98,25,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-8D/60D-2GB,[eSIM] Singapore 2GB/Day 8 Days (60-Day Validity),DAILY_PACK,SG,7.86,8,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-7D/60D-3GB,[eSIM] Thailand 3GB/Day 7 Days (60-Day Validity),DAILY_PACK,TH,9.74,7,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-1D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 1 Day (60-Day Validity),DAILY_PACK,SG,2.7,1,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-8D/60D-2GB,[eSIM] Vietnam 2GB/Day 8 Days (60-Day Validity),DAILY_PACK,VN,10.4,8,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-2D/60D-unlimited,[eSIM] China Unlimited/Day 2 Days (60-Day Validity),DAILY_PACK,CN,6.34,2,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-7D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 7 Days (60-Day Validity),DAILY_PACK,HK|MO,6.64,7,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-30D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 30 Days (60-Day Validity),DAILY_PACK,HK|MO,62.06,30,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-27D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 27 Days (60-Day Validity),DAILY_PACK,HK|MO,55.86,27,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-28D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 28 Days (60-Day Validity),DAILY_PACK,HK|MO,25.34,28,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,0.94,5,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-26D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 26 Days (60-Day Validity),DAILY_PACK,HK|MO,13.44,26,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-30GB,[eSIM] Singapore 30GB/3 Days (60-Day Validity),DATA_PACK,SG,14.74,3,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-27D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 27 Days (60-Day Validity),DAILY_PACK,HK|MO,13.96,27,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-12D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 12 Days (60-Day Validity),DAILY_PACK,HK|MO,11.38,12,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-20D/60D-1GB,[eSIM] China 1GB/Day 20 Days (60-Day Validity),DAILY_PACK,CN,12.8,20,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-50GB,[eSIM] Thailand 50GB/15 Days (60-Day Validity),DATA_PACK,TH,27.84,15,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-50GB,[eSIM] Hong Kong & Macau 50GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,27.58,30,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-10D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 10 Days (60-Day Validity),DAILY_PACK,HK|MO,5.18,10,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-1GB,[eSIM] Thailand 1GB/3 Days (60-Day Validity),DATA_PACK,TH,1.48,3,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-15D/60D-1GB,[eSIM] Thailand 1GB/Day 15 Days (60-Day Validity),DAILY_PACK,TH,8.36,15,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-10D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 10 Days (60-Day Validity),DAILY_PACK,SG,20.48,10,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-2D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 2 Days (60-Day Validity),DAILY_PACK,SG,4.58,2,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-1D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 1 Day (60-Day Validity),DAILY_PACK,HK|MO,2.68,1,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-50GB,[eSIM] China 50GB/30 Days (60-Day Validity),DATA_PACK,CN,38.4,30,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-50GB,[eSIM] China 50GB/5 Days (60-Day Validity),DATA_PACK,CN,31.08,5,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-25D/60D-1GB,[eSIM] China 1GB/Day 25 Days (60-Day Validity),DAILY_PACK,CN,15.68,25,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-9D/60D-1GB,[eSIM] Thailand 1GB/Day 9 Days (60-Day Validity),DAILY_PACK,TH,5.16,9,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-1GB,[eSIM] Vietnam 1GB/3 Days (60-Day Validity),DATA_PACK,VN,1.26,3,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-3GB,[eSIM] China 3GB/7 Days (60-Day Validity),DATA_PACK,CN,3.3,7,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-10GB,[eSIM] Vietnam 10GB/5 Days (60-Day Validity),DATA_PACK,VN,7.96,5,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-30D/60D-3GB,[eSIM] China 3GB/Day 30 Days (60-Day Validity),DAILY_PACK,CN,46,30,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-50GB,[eSIM] Vietnam 50GB/10 Days (60-Day Validity),DATA_PACK,VN,36.88,10,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-6D/60D-1GB,[eSIM] China 1GB/Day 6 Days (60-Day Validity),DAILY_PACK,CN,4.12,6,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-10GB,[eSIM] Hong Kong & Macau 10GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,5.86,10,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-7D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 7 Days (60-Day Validity),DAILY_PACK,VN,19.9,7,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-1GB,[eSIM] China 1GB/15 Days (60-Day Validity),DATA_PACK,CN,2.2,15,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-10GB,[eSIM] Thailand 10GB/15 Days (60-Day Validity),DATA_PACK,TH,6.8,15,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-3D/60D-3GB,[eSIM] Singapore 3GB/Day 3 Days (60-Day Validity),DAILY_PACK,SG,4.18,3,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-10GB,[eSIM] Hong Kong & Macau 10GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,5.0,3,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-1D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 1 Day (60-Day Validity),DAILY_PACK,HK|MO,1.12,1,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-5D/60D-1GB,[eSIM] Singapore 1GB/Day 5 Days (60-Day Validity),DAILY_PACK,SG,2.94,5,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-1GB,[eSIM] Singapore 1GB/30 Days (60-Day Validity),DATA_PACK,SG,1.8,30,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-30GB,[eSIM] Singapore 30GB/30 Days (60-Day Validity),DATA_PACK,SG,18.84,30,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-10GB,[eSIM] Hong Kong & Macau 10GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,6.9,30,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-6D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 6 Days (60-Day Validity),DAILY_PACK,HK|MO,7.76,6,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-4D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 4 Days (60-Day Validity),DAILY_PACK,SG,8.18,4,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-6D/60D-2GB,[eSIM] Thailand 2GB/Day 6 Days (60-Day Validity),DAILY_PACK,TH,6.14,6,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-3GB,[eSIM] Thailand 3GB/5 Days (60-Day Validity),DATA_PACK,TH,2.12,5,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-3GB,[eSIM] China 3GB/15 Days (60-Day Validity),DATA_PACK,CN,3.54,15,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-7D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 7 Days (60-Day Validity),DAILY_PACK,HK|MO,14.96,7,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-20GB,[eSIM] Singapore 20GB/10 Days (60-Day Validity),DATA_PACK,SG,11.46,10,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-30GB,[eSIM] China 30GB/10 Days (60-Day Validity),DATA_PACK,CN,22.54,10,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-3D/60D-3GB,[eSIM] Vietnam 3GB/Day 3 Days (60-Day Validity),DAILY_PACK,VN,5.68,3,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-10GB,[eSIM] Singapore 10GB/15 Days (60-Day Validity),DATA_PACK,SG,6.8,15,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-3D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 3 Days (60-Day Validity),DAILY_PACK,SG,6.64,3,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-10D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 10 Days (60-Day Validity),DAILY_PACK,VN,28.42,10,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-3D/60D-3GB,[eSIM] China 3GB/Day 3 Days (60-Day Validity),DAILY_PACK,CN,4.94,3,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-30D/60D-1GB,[eSIM] Thailand 1GB/Day 30 Days (60-Day Validity),DAILY_PACK,TH,16.7,30,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-9D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 9 Days (60-Day Validity),DAILY_PACK,VN,25.58,9,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-10GB,[eSIM] China 10GB/3 Days (60-Day Validity),DATA_PACK,CN,7.32,3,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-1GB,[eSIM] China 1GB/7 Days (60-Day Validity),DATA_PACK,CN,1.4,7,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-24D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 24 Days (60-Day Validity),DAILY_PACK,HK|MO,49.66,24,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-50GB,[eSIM] Thailand 50GB/3 Days (60-Day Validity),DATA_PACK,TH,22.12,3,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-20GB,[eSIM] China 20GB/7 Days (60-Day Validity),DATA_PACK,CN,15.84,7,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-5D/60D-1GB,[eSIM] China 1GB/Day 5 Days (60-Day Validity),DAILY_PACK,CN,3.52,5,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-22D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 22 Days (60-Day Validity),DAILY_PACK,HK|MO,27.5,22,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-3GB,[eSIM] China 3GB/30 Days (60-Day Validity),DATA_PACK,CN,3.66,30,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-5D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 5 Days (60-Day Validity),DAILY_PACK,HK|MO,6.68,5,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-6D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 6 Days (60-Day Validity),DAILY_PACK,TH,12.28,6,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-15D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 15 Days (60-Day Validity),DAILY_PACK,SG,30.72,15,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-30D/60D-1GB,[eSIM] China 1GB/Day 30 Days (60-Day Validity),DAILY_PACK,CN,18.98,30,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-20GB,[eSIM] China 20GB/5 Days (60-Day Validity),DATA_PACK,CN,14.62,5,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-12D/60D-3GB,[eSIM] Vietnam 3GB/Day 12 Days (60-Day Validity),DAILY_PACK,VN,20.46,12,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-15D/60D-3GB,[eSIM] Vietnam 3GB/Day 15 Days (60-Day Validity),DAILY_PACK,VN,25.58,15,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-5GB,[eSIM] Singapore 5GB/7 Days (60-Day Validity),DATA_PACK,SG,3.76,7,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-30GB,[eSIM] Thailand 30GB/7 Days (60-Day Validity),DATA_PACK,TH,16.38,7,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-15D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 15 Days (60-Day Validity),DAILY_PACK,VN,40.74,15,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-2D/60D-3GB,[eSIM] Vietnam 3GB/Day 2 Days (60-Day Validity),DAILY_PACK,VN,4.04,2,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-30D/60D-2GB,[eSIM] Vietnam 2GB/Day 30 Days (60-Day Validity),DAILY_PACK,VN,37.9,30,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-25D/60D-2GB,[eSIM] Thailand 2GB/Day 25 Days (60-Day Validity),DAILY_PACK,TH,23.54,25,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-20GB,[eSIM] Singapore 20GB/15 Days (60-Day Validity),DATA_PACK,SG,12.28,15,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-5D/60D-3GB,[eSIM] Thailand 3GB/Day 5 Days (60-Day Validity),DAILY_PACK,TH,6.76,5,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-30GB,[eSIM] Thailand 30GB/30 Days (60-Day Validity),DATA_PACK,TH,18.84,30,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-28D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 28 Days (60-Day Validity),DAILY_PACK,HK|MO,14.48,28,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-25D/60D-1GB,[eSIM] Thailand 1GB/Day 25 Days (60-Day Validity),DAILY_PACK,TH,13.92,25,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-1GB,[eSIM] China 1GB/10 Days (60-Day Validity),DATA_PACK,CN,1.96,10,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-4D/60D-3GB,[eSIM] Singapore 3GB/Day 4 Days (60-Day Validity),DAILY_PACK,SG,5.56,4,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-20GB,[eSIM] China 20GB/3 Days (60-Day Validity),DATA_PACK,CN,13.4,3,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-5GB,[eSIM] China 5GB/7 Days (60-Day Validity),DATA_PACK,CN,4.88,7,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-1GB,[eSIM] China 1GB/5 Days (60-Day Validity),DATA_PACK,CN,1.46,5,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-24D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 24 Days (60-Day Validity),DAILY_PACK,HK|MO,30,24,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-10D/60D-3GB,[eSIM] Vietnam 3GB/Day 10 Days (60-Day Validity),DAILY_PACK,VN,17.06,10,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-13D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 13 Days (60-Day Validity),DAILY_PACK,HK|MO,12.32,13,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-27D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 27 Days (60-Day Validity),DAILY_PACK,HK|MO,24.44,27,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-8D/60D-2GB,[eSIM] Thailand 2GB/Day 8 Days (60-Day Validity),DAILY_PACK,TH,7.86,8,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-15D/60D-2GB,[eSIM] Thailand 2GB/Day 15 Days (60-Day Validity),DAILY_PACK,TH,14.12,15,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-3D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 3 Days (60-Day Validity),DAILY_PACK,TH,6.64,3,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-15D/60D-3GB,[eSIM] Singapore 3GB/Day 15 Days (60-Day Validity),DAILY_PACK,SG,20.26,15,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-50GB,[eSIM] China 50GB/3 Days (60-Day Validity),DATA_PACK,CN,29.86,3,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-3D/60D-unlimited,[eSIM] China Unlimited/Day 3 Days (60-Day Validity),DAILY_PACK,CN,9.14,3,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-15D/60D-1GB,[eSIM] China 1GB/Day 15 Days (60-Day Validity),DAILY_PACK,CN,9.7,15,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-20D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 20 Days (60-Day Validity),DAILY_PACK,TH,40.94,20,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-22D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 22 Days (60-Day Validity),DAILY_PACK,HK|MO,19.92,22,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-2D/60D-2GB,[eSIM] Singapore 2GB/Day 2 Days (60-Day Validity),DAILY_PACK,SG,2.46,2,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-30GB,[eSIM] Thailand 30GB/5 Days (60-Day Validity),DATA_PACK,TH,15.56,5,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-30D/60D-30GB,[eSIM] Hong Kong & Macau 30GB/30 Days (60-Day Validity),DATA_PACK,HK|MO,17.42,30,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-17D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 17 Days (60-Day Validity),DAILY_PACK,HK|MO,8.8,17,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-5D/60D-1GB,[eSIM] Vietnam 1GB/Day 5 Days (60-Day Validity),DAILY_PACK,VN,3.86,5,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-30GB,[eSIM] Hong Kong & Macau 30GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,16.56,15,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-7D/60D-1GB,[eSIM] Vietnam 1GB/Day 7 Days (60-Day Validity),DAILY_PACK,VN,5.4,7,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-6D/60D-unlimited,[eSIM] China Unlimited/Day 6 Days (60-Day Validity),DAILY_PACK,CN,18.28,6,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-2D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 2 Days (60-Day Validity),DAILY_PACK,HK|MO,4.82,2,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-8D/60D-3GB,[eSIM] Thailand 3GB/Day 8 Days (60-Day Validity),DAILY_PACK,TH,10.82,8,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,2.06,5,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-30GB,[eSIM] Vietnam 30GB/10 Days (60-Day Validity),DATA_PACK,VN,24,10,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-9D/60D-1GB,[eSIM] Vietnam 1GB/Day 9 Days (60-Day Validity),DAILY_PACK,VN,6.7,9,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-5GB,[eSIM] Singapore 5GB/3 Days (60-Day Validity),DATA_PACK,SG,3.28,3,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-3GB,[eSIM] Singapore 3GB/30 Days (60-Day Validity),DATA_PACK,SG,3.12,30,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-20GB,[eSIM] China 20GB/30 Days (60-Day Validity),DATA_PACK,CN,17.68,30,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-29D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 29 Days (60-Day Validity),DAILY_PACK,HK|MO,36.24,29,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-5D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 5 Days (60-Day Validity),DAILY_PACK,SG,10.24,5,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-25D/60D-3GB,[eSIM] Singapore 3GB/Day 25 Days (60-Day Validity),DAILY_PACK,SG,33.78,25,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,2.58,10,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-1D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 1 Day (60-Day Validity),DAILY_PACK,VN,4.42,1,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-30D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 30 Days (60-Day Validity),DAILY_PACK,HK|MO,15.52,30,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-3D/60D-1GB,[eSIM] China 1GB/Day 3 Days (60-Day Validity),DAILY_PACK,CN,2.48,3,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-20GB,[eSIM] China 20GB/15 Days (60-Day Validity),DATA_PACK,CN,17.06,15,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-4D/60D-1GB,[eSIM] Thailand 1GB/Day 4 Days (60-Day Validity),DAILY_PACK,TH,2.56,4,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-10GB,[eSIM] Thailand 10GB/3 Days (60-Day Validity),DATA_PACK,TH,5.16,3,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-15D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 15 Days (60-Day Validity),DAILY_PACK,HK|MO,13.58,15,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-8D/60D-3GB,[eSIM] Vietnam 3GB/Day 8 Days (60-Day Validity),DAILY_PACK,VN,13.64,8,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-50GB,[eSIM] China 50GB/7 Days (60-Day Validity),DATA_PACK,CN,33.52,7,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-30D/60D-1GB,[eSIM] Singapore 1GB/Day 30 Days (60-Day Validity),DAILY_PACK,SG,16.7,30,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-6D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 6 Days (60-Day Validity),DAILY_PACK,HK|MO,12.94,6,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-10GB,[eSIM] Singapore 10GB/7 Days (60-Day Validity),DATA_PACK,SG,5.9,7,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-1GB,[eSIM] Thailand 1GB/5 Days (60-Day Validity),DATA_PACK,TH,1.56,5,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-20GB,[eSIM] Hong Kong & Macau 20GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,11.2,7,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-8D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 8 Days (60-Day Validity),DAILY_PACK,VN,22.74,8,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-3D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 3 Days (60-Day Validity),DAILY_PACK,HK|MO,6.72,3,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-50GB,[eSIM] Hong Kong & Macau 50GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,23.7,7,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-1D/60D-3GB,[eSIM] Singapore 3GB/Day 1 Day (60-Day Validity),DAILY_PACK,SG,1.56,1,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-1GB,[eSIM] Vietnam 1GB/30 Days (60-Day Validity),DATA_PACK,VN,1.9,30,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-24D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 24 Days (60-Day Validity),DAILY_PACK,HK|MO,12.42,24,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-30GB,[eSIM] Vietnam 30GB/3 Days (60-Day Validity),DATA_PACK,VN,20.34,3,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,1.64,3,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-8D/60D-2GB,[eSIM] China 2GB/Day 8 Days (60-Day Validity),DAILY_PACK,CN,9.28,8,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-30GB,[eSIM] Singapore 30GB/10 Days (60-Day Validity),DATA_PACK,SG,17.2,10,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-9D/60D-2GB,[eSIM] China 2GB/Day 9 Days (60-Day Validity),DAILY_PACK,CN,10.52,9,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-4D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 4 Days (60-Day Validity),DAILY_PACK,TH,8.18,4,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-9D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 9 Days (60-Day Validity),DAILY_PACK,SG,18.42,9,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-1GB,[eSIM] Thailand 1GB/7 Days (60-Day Validity),DATA_PACK,TH,1.64,7,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-5GB,[eSIM] Vietnam 5GB/3 Days (60-Day Validity),DATA_PACK,VN,4.8,3,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-10D/60D-1GB,[eSIM] China 1GB/Day 10 Days (60-Day Validity),DAILY_PACK,CN,6.62,10,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-9D/60D-1GB,[eSIM] Singapore 1GB/Day 9 Days (60-Day Validity),DAILY_PACK,SG,5.16,9,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-50GB,[eSIM] China 50GB/15 Days (60-Day Validity),DATA_PACK,CN,36.56,15,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-19D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 19 Days (60-Day Validity),DAILY_PACK,HK|MO,9.82,19,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-9D/60D-3GB,[eSIM] Thailand 3GB/Day 9 Days (60-Day Validity),DAILY_PACK,TH,12.16,9,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-20D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 20 Days (60-Day Validity),DAILY_PACK,HK|MO,10.34,20,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-3GB,[eSIM] China 3GB/5 Days (60-Day Validity),DATA_PACK,CN,3.16,5,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-2D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 2 Days (60-Day Validity),DAILY_PACK,HK|MO,2.94,2,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-15D/60D-2GB,[eSIM] Vietnam 2GB/Day 15 Days (60-Day Validity),DAILY_PACK,VN,19.14,15,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-6D/60D-2GB,[eSIM] Vietnam 2GB/Day 6 Days (60-Day Validity),DAILY_PACK,VN,7.96,6,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-50GB,[eSIM] Thailand 50GB/5 Days (60-Day Validity),DATA_PACK,TH,23.74,5,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-9D/60D-2GB,[eSIM] Thailand 2GB/Day 9 Days (60-Day Validity),DAILY_PACK,TH,8.84,9,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-3D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 3 Days (60-Day Validity),DAILY_PACK,VN,10.24,3,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,1.2,15,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-5D/60D-2GB,[eSIM] Vietnam 2GB/Day 5 Days (60-Day Validity),DAILY_PACK,VN,6.64,5,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-1D/60D-2GB,[eSIM] Thailand 2GB/Day 1 Day (60-Day Validity),DAILY_PACK,TH,1.48,1,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-20GB,[eSIM] China 20GB/10 Days (60-Day Validity),DATA_PACK,CN,16.46,10,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-20GB,[eSIM] Singapore 20GB/5 Days (60-Day Validity),DATA_PACK,SG,10.24,5,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-30D/60D-1GB,[eSIM] China 1GB/30 Days (60-Day Validity),DATA_PACK,CN,2.44,30,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-9D/60D-2GB,[eSIM] Vietnam 2GB/Day 9 Days (60-Day Validity),DAILY_PACK,VN,11.7,9,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-1GB,[eSIM] Singapore 1GB/15 Days (60-Day Validity),DATA_PACK,SG,1.72,15,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-30GB,[eSIM] Vietnam 30GB/7 Days (60-Day Validity),DATA_PACK,VN,22.74,7,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-10D/60D-3GB,[eSIM] China 3GB/Day 10 Days (60-Day Validity),DAILY_PACK,CN,15.48,10,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-5D/60D-3GB,[eSIM] Vietnam 3GB/Day 5 Days (60-Day Validity),DAILY_PACK,VN,8.84,5,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-8D/60D-1GB,[eSIM] China 1GB/Day 8 Days (60-Day Validity),DAILY_PACK,CN,5.16,8,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,1.12,10,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-7D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 7 Days (60-Day Validity),DAILY_PACK,HK|MO,3.74,7,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-18D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 18 Days (60-Day Validity),DAILY_PACK,HK|MO,9.32,18,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-30GB,[eSIM] Hong Kong & Macau 30GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,15.68,10,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-5D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 5 Days (60-Day Validity),DAILY_PACK,HK|MO,10.78,5,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-3GB,[eSIM] Thailand 3GB/10 Days (60-Day Validity),DATA_PACK,TH,2.62,10,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-7D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 7 Days (60-Day Validity),DAILY_PACK,HK|MO,9.06,7,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-18D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 18 Days (60-Day Validity),DAILY_PACK,HK|MO,22.5,18,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-50GB,[eSIM] Thailand 50GB/7 Days (60-Day Validity),DATA_PACK,TH,24.98,7,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-5GB,[eSIM] China 5GB/5 Days (60-Day Validity),DATA_PACK,CN,4.76,5,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-20GB,[eSIM] Vietnam 20GB/15 Days (60-Day Validity),DATA_PACK,VN,18.32,15,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-30D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 30 Days (60-Day Validity),DAILY_PACK,HK|MO,37.5,30,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-5D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 5 Days (60-Day Validity),DAILY_PACK,VN,15.48,5,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-9D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 9 Days (60-Day Validity),DAILY_PACK,HK|MO,11.64,9,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-20D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 20 Days (60-Day Validity),DAILY_PACK,VN,53.82,20,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-7D/60D-3GB,[eSIM] Vietnam 3GB/Day 7 Days (60-Day Validity),DAILY_PACK,VN,11.94,7,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-50GB,[eSIM] Hong Kong & Macau 50GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,25.86,15,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-12D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 12 Days (60-Day Validity),DAILY_PACK,SG,24.56,12,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-5GB,[eSIM] Hong Kong & Macau 5GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,3.44,7,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-7D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 7 Days (60-Day Validity),DAILY_PACK,SG,14.34,7,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-3GB,[eSIM] Thailand 3GB/3 Days (60-Day Validity),DATA_PACK,TH,1.92,3,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-10D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 10 Days (60-Day Validity),DAILY_PACK,TH,20.48,10,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-10GB,[eSIM] Singapore 10GB/30 Days (60-Day Validity),DATA_PACK,SG,7.38,30,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-25D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 25 Days (60-Day Validity),DAILY_PACK,TH,51.18,25,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-10GB,[eSIM] Singapore 10GB/3 Days (60-Day Validity),DATA_PACK,SG,5.16,3,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-2D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 2 Days (60-Day Validity),DAILY_PACK,HK|MO,1.64,2,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-15D/60D-2GB,[eSIM] Singapore 2GB/Day 15 Days (60-Day Validity),DAILY_PACK,SG,14.12,15,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-1GB,[eSIM] Singapore 1GB/5 Days (60-Day Validity),DATA_PACK,SG,1.56,5,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-1D/60D-1GB,[eSIM] China 1GB/Day 1 Day (60-Day Validity),DAILY_PACK,CN,1.1,1,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-30D/60D-3GB,[eSIM] Singapore 3GB/Day 30 Days (60-Day Validity),DAILY_PACK,SG,39.3,30,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-14D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 14 Days (60-Day Validity),DAILY_PACK,HK|MO,12.68,14,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-12D/60D-2GB,[eSIM] Vietnam 2GB/Day 12 Days (60-Day Validity),DAILY_PACK,VN,15.3,12,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-20GB,[eSIM] Singapore 20GB/7 Days (60-Day Validity),DATA_PACK,SG,10.64,7,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-2D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 2 Days (60-Day Validity),DAILY_PACK,TH,4.58,2,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-3D/60D-1GB,[eSIM] Vietnam 1GB/Day 3 Days (60-Day Validity),DAILY_PACK,VN,2.7,3,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-5GB,[eSIM] Thailand 5GB/5 Days (60-Day Validity),DATA_PACK,TH,3.44,5,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-20GB,[eSIM] Singapore 20GB/30 Days (60-Day Validity),DATA_PACK,SG,13.1,30,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-10GB,[eSIM] Vietnam 10GB/7 Days (60-Day Validity),DATA_PACK,VN,8.72,7,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-20D/60D-2GB,[eSIM] Vietnam 2GB/Day 20 Days (60-Day Validity),DAILY_PACK,VN,25.52,20,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-7D/60D-unlimited,[eSIM] China Unlimited/Day 7 Days (60-Day Validity),DAILY_PACK,CN,20.48,7,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-30D/60D-2GB,[eSIM] China 2GB/Day 30 Days (60-Day Validity),DAILY_PACK,CN,33.62,30,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-8D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 8 Days (60-Day Validity),DAILY_PACK,HK|MO,17.1,8,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-5D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 5 Days (60-Day Validity),DAILY_PACK,HK|MO,2.94,5,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-5GB,[eSIM] Hong Kong & Macau 5GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,3.7,10,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-5GB,[eSIM] Thailand 5GB/7 Days (60-Day Validity),DATA_PACK,TH,3.76,7,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-23D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 23 Days (60-Day Validity),DAILY_PACK,HK|MO,28.74,23,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-5GB,[eSIM] Vietnam 5GB/5 Days (60-Day Validity),DATA_PACK,VN,5.06,5,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-5D/60D-2GB,[eSIM] China 2GB/Day 5 Days (60-Day Validity),DAILY_PACK,CN,6.18,5,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-21D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 21 Days (60-Day Validity),DAILY_PACK,HK|MO,43.62,21,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-29D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 29 Days (60-Day Validity),DAILY_PACK,HK|MO,60,29,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-30D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 30 Days (60-Day Validity),DAILY_PACK,VN,80.34,30,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-10D/60D-3GB,[eSIM] Singapore 3GB/Day 10 Days (60-Day Validity),DAILY_PACK,SG,13.52,10,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-3D/60D-3GB,[eSIM] Thailand 3GB/Day 3 Days (60-Day Validity),DAILY_PACK,TH,4.18,3,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-7D/60D-2GB,[eSIM] Thailand 2GB/Day 7 Days (60-Day Validity),DAILY_PACK,TH,7.16,7,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-15D/60D-3GB,[eSIM] Thailand 3GB/Day 15 Days (60-Day Validity),DAILY_PACK,TH,20.26,15,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-25D/60D-2GB,[eSIM] Singapore 2GB/Day 25 Days (60-Day Validity),DAILY_PACK,SG,23.54,25,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-1GB,[eSIM] Vietnam 1GB/5 Days (60-Day Validity),DATA_PACK,VN,1.38,5,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-12D/60D-unlimited,[eSIM] China Unlimited/Day 12 Days (60-Day Validity),DAILY_PACK,CN,35.1,12,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-25D/60D-2GB,[eSIM] China 2GB/Day 25 Days (60-Day Validity),DAILY_PACK,CN,28.68,25,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-2D/60D-2GB,[eSIM] Vietnam 2GB/Day 2 Days (60-Day Validity),DAILY_PACK,VN,2.78,2,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-50GB,[eSIM] Hong Kong & Macau 50GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,24.56,10,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-13D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 13 Days (60-Day Validity),DAILY_PACK,HK|MO,16.8,13,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-5GB,[eSIM] Singapore 5GB/5 Days (60-Day Validity),DATA_PACK,SG,3.44,5,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-12D/60D-2GB,[eSIM] Singapore 2GB/Day 12 Days (60-Day Validity),DAILY_PACK,SG,11.8,12,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-20D/60D-1GB,[eSIM] Vietnam 1GB/Day 20 Days (60-Day Validity),DAILY_PACK,VN,13.9,20,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-2D/60D-1GB,[eSIM] Vietnam 1GB/Day 2 Days (60-Day Validity),DAILY_PACK,VN,1.94,2,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-5GB,[eSIM] Singapore 5GB/30 Days (60-Day Validity),DATA_PACK,SG,4.5,30,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-50GB,[eSIM] Vietnam 50GB/3 Days (60-Day Validity),DATA_PACK,VN,30.32,3,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-20D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 20 Days (60-Day Validity),DAILY_PACK,SG,40.94,20,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-5D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 5 Days (60-Day Validity),DAILY_PACK,HK|MO,4.96,5,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-20GB,[eSIM] Vietnam 20GB/30 Days (60-Day Validity),DATA_PACK,VN,19.2,30,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-4D/60D-1GB,[eSIM] China 1GB/Day 4 Days (60-Day Validity),DAILY_PACK,CN,2.88,4,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-8D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 8 Days (60-Day Validity),DAILY_PACK,HK|MO,4.28,8,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-8D/60D-1GB,[eSIM] Vietnam 1GB/Day 8 Days (60-Day Validity),DAILY_PACK,VN,5.96,8,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-10GB,[eSIM] China 10GB/5 Days (60-Day Validity),DATA_PACK,CN,7.44,5,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-10GB,[eSIM] Hong Kong & Macau 10GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,5.18,5,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-20D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 20 Days (60-Day Validity),DAILY_PACK,HK|MO,25.0,20,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-50GB,[eSIM] Vietnam 50GB/15 Days (60-Day Validity),DATA_PACK,VN,38.9,15,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-5D/60D-2GB,[eSIM] Thailand 2GB/Day 5 Days (60-Day Validity),DAILY_PACK,TH,5.12,5,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-20GB,[eSIM] Thailand 20GB/5 Days (60-Day Validity),DATA_PACK,TH,10.24,5,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-6D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 6 Days (60-Day Validity),DAILY_PACK,HK|MO,3.36,6,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-3GB,[eSIM] Singapore 3GB/5 Days (60-Day Validity),DATA_PACK,SG,2.12,5,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-3GB,[eSIM] Vietnam 3GB/30 Days (60-Day Validity),DATA_PACK,VN,4.42,30,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-28D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 28 Days (60-Day Validity),DAILY_PACK,HK|MO,57.92,28,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-4D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 4 Days (60-Day Validity),DAILY_PACK,VN,12.64,4,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-9D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 9 Days (60-Day Validity),DAILY_PACK,TH,18.42,9,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-3GB,[eSIM] Singapore 3GB/15 Days (60-Day Validity),DATA_PACK,SG,2.78,15,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-12D/60D-1GB,[eSIM] Vietnam 1GB/Day 12 Days (60-Day Validity),DAILY_PACK,VN,8.94,12,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-17D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 17 Days (60-Day Validity),DAILY_PACK,HK|MO,15.38,17,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-20GB,[eSIM] Hong Kong & Macau 20GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,10.34,5,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-30D/60D-2GB,[eSIM] Thailand 2GB/Day 30 Days (60-Day Validity),DAILY_PACK,TH,28.26,30,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-19D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 19 Days (60-Day Validity),DAILY_PACK,HK|MO,23.74,19,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-16D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 16 Days (60-Day Validity),DAILY_PACK,HK|MO,33.24,16,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-10GB,[eSIM] China 10GB/10 Days (60-Day Validity),DATA_PACK,CN,8.4,10,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-30GB,[eSIM] China 30GB/15 Days (60-Day Validity),DATA_PACK,CN,23.76,15,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-1D/60D-2GB,[eSIM] Singapore 2GB/Day 1 Day (60-Day Validity),DAILY_PACK,SG,1.48,1,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-30GB,[eSIM] China 30GB/3 Days (60-Day Validity),DATA_PACK,CN,18.9,3,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-15D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 15 Days (60-Day Validity),DAILY_PACK,HK|MO,31.42,15,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-4D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 4 Days (60-Day Validity),DAILY_PACK,HK|MO,5.34,4,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-25D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 25 Days (60-Day Validity),DAILY_PACK,HK|MO,22.62,25,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-3D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 3 Days (60-Day Validity),DAILY_PACK,HK|MO,4.14,3,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-25D/60D-1GB,[eSIM] Vietnam 1GB/Day 25 Days (60-Day Validity),DAILY_PACK,VN,17.36,25,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-2D/60D-2GB,[eSIM] China 2GB/Day 2 Days (60-Day Validity),DAILY_PACK,CN,2.68,2,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-15D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 15 Days (60-Day Validity),DAILY_PACK,HK|MO,19.14,15,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-3GB,[eSIM] Singapore 3GB/3 Days (60-Day Validity),DATA_PACK,SG,1.92,3,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-20D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 20 Days (60-Day Validity),DAILY_PACK,HK|MO,41.56,20,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-50GB,[eSIM] Hong Kong & Macau 50GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,21.98,3,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-5GB,[eSIM] China 5GB/10 Days (60-Day Validity),DATA_PACK,CN,5.0,10,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-30GB,[eSIM] Vietnam 30GB/5 Days (60-Day Validity),DATA_PACK,VN,21.48,5,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-3GB,[eSIM] Thailand 3GB/30 Days (60-Day Validity),DATA_PACK,TH,3.12,30,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-10GB,[eSIM] Vietnam 10GB/3 Days (60-Day Validity),DATA_PACK,VN,7.32,3,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-30GB,[eSIM] Singapore 30GB/7 Days (60-Day Validity),DATA_PACK,SG,16.38,7,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-30D/60D-2GB,[eSIM] Singapore 2GB/Day 30 Days (60-Day Validity),DAILY_PACK,SG,28.26,30,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-7D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 7 Days (60-Day Validity),DAILY_PACK,TH,14.34,7,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-1D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 1 Day (60-Day Validity),DAILY_PACK,TH,2.7,1,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-12D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 12 Days (60-Day Validity),DAILY_PACK,HK|MO,6.2,12,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-9D/60D-3GB,[eSIM] Vietnam 3GB/Day 9 Days (60-Day Validity),DAILY_PACK,VN,15.34,9,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-6D/60D-2GB,[eSIM] China 2GB/Day 6 Days (60-Day Validity),DAILY_PACK,CN,7.22,6,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-16D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 16 Days (60-Day Validity),DAILY_PACK,HK|MO,8.28,16,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-22D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 22 Days (60-Day Validity),DAILY_PACK,HK|MO,11.38,22,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-25D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 25 Days (60-Day Validity),DAILY_PACK,HK|MO,31.24,25,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-2D/60D-1GB,[eSIM] China 1GB/Day 2 Days (60-Day Validity),DAILY_PACK,CN,1.64,2,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-10D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 10 Days (60-Day Validity),DAILY_PACK,HK|MO,12.94,10,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-20D/60D-unlimited,[eSIM] China Unlimited/Day 20 Days (60-Day Validity),DAILY_PACK,CN,58.5,20,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-3GB,[eSIM] Thailand 3GB/15 Days (60-Day Validity),DATA_PACK,TH,2.78,15,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-4D/60D-2GB,[eSIM] Thailand 2GB/Day 4 Days (60-Day Validity),DAILY_PACK,TH,4.1,4,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-3D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 3 Days (60-Day Validity),DAILY_PACK,HK|MO,3.1,3,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-7D/60D-1GB,[eSIM] China 1GB/Day 7 Days (60-Day Validity),DAILY_PACK,CN,4.54,7,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-16D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 16 Days (60-Day Validity),DAILY_PACK,HK|MO,20.42,16,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-30D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 30 Days (60-Day Validity),DAILY_PACK,HK|MO,27.16,30,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-15D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 15 Days (60-Day Validity),DAILY_PACK,TH,30.72,15,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-25D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 25 Days (60-Day Validity),DAILY_PACK,VN,66.94,25,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-5GB,[eSIM] Thailand 5GB/10 Days (60-Day Validity),DATA_PACK,TH,3.84,10,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-20GB,[eSIM] Vietnam 20GB/3 Days (60-Day Validity),DATA_PACK,VN,14.52,3,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-3D/60D-3GB,[eSIM] China 3GB/3 Days (60-Day Validity),DATA_PACK,CN,3.04,3,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-26D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 26 Days (60-Day Validity),DAILY_PACK,HK|MO,23.54,26,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-1D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 1 Day (60-Day Validity),DAILY_PACK,HK|MO,1.64,1,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-23D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 23 Days (60-Day Validity),DAILY_PACK,HK|MO,11.9,23,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-3GB,[eSIM] Vietnam 3GB/10 Days (60-Day Validity),DATA_PACK,VN,3.92,10,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-20GB,[eSIM] Hong Kong & Macau 20GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,9.92,3,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-10D/60D-3GB,[eSIM] China 3GB/10 Days (60-Day Validity),DATA_PACK,CN,3.42,10,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-10D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 10 Days (60-Day Validity),DAILY_PACK,HK|MO,20.94,10,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-10D/60D-unlimited,[eSIM] China Unlimited/Day 10 Days (60-Day Validity),DAILY_PACK,CN,29.26,10,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-10GB,[eSIM] Hong Kong & Macau 10GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,5.52,7,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-25D/60D-1GB,[eSIM] Singapore 1GB/Day 25 Days (60-Day Validity),DAILY_PACK,SG,13.92,25,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-15D/60D-unlimited,[eSIM] China Unlimited/Day 15 Days (60-Day Validity),DAILY_PACK,CN,43.88,15,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-30GB,[eSIM] Thailand 30GB/15 Days (60-Day Validity),DATA_PACK,TH,18.02,15,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-2D/60D-3GB,[eSIM] China 3GB/Day 2 Days (60-Day Validity),DAILY_PACK,CN,3.52,2,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-50GB,[eSIM] Vietnam 50GB/5 Days (60-Day Validity),DATA_PACK,VN,32.58,5,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-11D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 11 Days (60-Day Validity),DAILY_PACK,HK|MO,5.68,11,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-8D/60D-3GB,[eSIM] Singapore 3GB/Day 8 Days (60-Day Validity),DAILY_PACK,SG,10.82,8,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-2D/60D-1GB,[eSIM] Thailand 1GB/Day 2 Days (60-Day Validity),DAILY_PACK,TH,1.4,2,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-1GB,[eSIM] Vietnam 1GB/15 Days (60-Day Validity),DATA_PACK,VN,1.76,15,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-3D/60D-3GB,[eSIM] Vietnam 3GB/3 Days (60-Day Validity),DATA_PACK,VN,2.96,3,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-21D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 21 Days (60-Day Validity),DAILY_PACK,HK|MO,19.0,21,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-20GB,[eSIM] Hong Kong & Macau 20GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,12.06,15,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-1GB,[eSIM] Thailand 1GB/30 Days (60-Day Validity),DATA_PACK,TH,1.8,30,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-50GB,[eSIM] Singapore 50GB/10 Days (60-Day Validity),DATA_PACK,SG,26.86,10,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-10D/60D-2GB,[eSIM] Thailand 2GB/Day 10 Days (60-Day Validity),DAILY_PACK,TH,9.82,10,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-29D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 29 Days (60-Day Validity),DAILY_PACK,HK|MO,15.0,29,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-10D/60D-2GB,[eSIM] Vietnam 2GB/Day 10 Days (60-Day Validity),DAILY_PACK,VN,12.88,10,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-8D/60D-unlimited,[eSIM] China Unlimited/Day 8 Days (60-Day Validity),DAILY_PACK,CN,23.4,8,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-25D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 25 Days (60-Day Validity),DAILY_PACK,HK|MO,51.72,25,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-25D/60D-2GB,[eSIM] Vietnam 2GB/Day 25 Days (60-Day Validity),DAILY_PACK,VN,31.58,25,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-15D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 15 Days (60-Day Validity),DAILY_PACK,HK|MO,7.76,15,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,2.32,7,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-10D/60D-1GB,[eSIM] Thailand 1GB/Day 10 Days (60-Day Validity),DAILY_PACK,TH,5.74,10,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-3D/60D-2GB,[eSIM] Vietnam 2GB/Day 3 Days (60-Day Validity),DAILY_PACK,VN,4.16,3,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-5GB,[eSIM] Thailand 5GB/30 Days (60-Day Validity),DATA_PACK,TH,4.5,30,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-4D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 4 Days (60-Day Validity),DAILY_PACK,HK|MO,2.48,4,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-1D/60D-1GB,[eSIM] Vietnam 1GB/Day 1 Day (60-Day Validity),DAILY_PACK,VN,1.2,1,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-10D/60D-2GB,[eSIM] China 2GB/Day 10 Days (60-Day Validity),DAILY_PACK,CN,11.56,10,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-5D/60D-2GB,[eSIM] Singapore 2GB/Day 5 Days (60-Day Validity),DAILY_PACK,SG,5.12,5,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-9D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 9 Days (60-Day Validity),DAILY_PACK,HK|MO,4.82,9,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-1GB,[eSIM] Thailand 1GB/10 Days (60-Day Validity),DATA_PACK,TH,1.68,10,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-30D/60D-3GB,[eSIM] Thailand 3GB/Day 30 Days (60-Day Validity),DAILY_PACK,TH,39.3,30,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-1D/60D-3GB,[eSIM] Thailand 3GB/Day 1 Day (60-Day Validity),DAILY_PACK,TH,1.56,1,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-5GB,[eSIM] Vietnam 5GB/15 Days (60-Day Validity),DATA_PACK,VN,5.94,15,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-6D/60D-1GB,[eSIM] Thailand 1GB/Day 6 Days (60-Day Validity),DAILY_PACK,TH,3.54,6,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-26D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 26 Days (60-Day Validity),DAILY_PACK,HK|MO,53.8,26,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-3GB,[eSIM] Singapore 3GB/7 Days (60-Day Validity),DATA_PACK,SG,2.46,7,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-14D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 14 Days (60-Day Validity),DAILY_PACK,HK|MO,29.32,14,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-30D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 30 Days (60-Day Validity),DAILY_PACK,TH,61.42,30,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-1D/60D-2GB,[eSIM] China 2GB/Day 1 Day (60-Day Validity),DAILY_PACK,CN,1.46,1,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-8D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 8 Days (60-Day Validity),DAILY_PACK,HK|MO,7.58,8,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,0.86,3,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-1D/60D-2GB,[eSIM] Vietnam 2GB/Day 1 Day (60-Day Validity),DAILY_PACK,VN,1.76,1,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-1GB,[eSIM] Singapore 1GB/7 Days (60-Day Validity),DATA_PACK,SG,1.64,7,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-12D/60D-1GB,[eSIM] Singapore 1GB/Day 12 Days (60-Day Validity),DAILY_PACK,SG,6.88,12,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-7D/60D-3GB,[eSIM] Singapore 3GB/Day 7 Days (60-Day Validity),DAILY_PACK,SG,9.74,7,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-15D/60D-3GB,[eSIM] China 3GB/Day 15 Days (60-Day Validity),DAILY_PACK,CN,23.12,15,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-6D/60D-1GB,[eSIM] Singapore 1GB/Day 6 Days (60-Day Validity),DAILY_PACK,SG,3.54,6,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-18D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 18 Days (60-Day Validity),DAILY_PACK,HK|MO,16.3,18,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-5GB,[eSIM] Singapore 5GB/15 Days (60-Day Validity),DATA_PACK,SG,4.1,15,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-7D/60D-30GB,[eSIM] Hong Kong & Macau 30GB/7 Days (60-Day Validity),DATA_PACK,HK|MO,14.82,7,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-1D/60D-3GB,[eSIM] Vietnam 3GB/Day 1 Day (60-Day Validity),DAILY_PACK,VN,2.4,1,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-6D/60D-3GB,[eSIM] China 3GB/Day 6 Days (60-Day Validity),DAILY_PACK,CN,9.5,6,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-3D/60D-5GB,[eSIM] Hong Kong & Macau 5GB/3 Days (60-Day Validity),DATA_PACK,HK|MO,2.84,3,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-2D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 2 Days (60-Day Validity),DAILY_PACK,VN,8.34,2,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-5GB,[eSIM] Hong Kong & Macau 5GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,3.1,5,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-9D/60D-unlimited,[eSIM] China Unlimited/Day 9 Days (60-Day Validity),DAILY_PACK,CN,26.32,9,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-28D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 28 Days (60-Day Validity),DAILY_PACK,HK|MO,35.0,28,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-4D/60D-1GB,[eSIM] Singapore 1GB/Day 4 Days (60-Day Validity),DAILY_PACK,SG,2.56,4,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-15D/60D-1GB,[eSIM] Singapore 1GB/Day 15 Days (60-Day Validity),DAILY_PACK,SG,8.36,15,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-6D/60D-2GB,[eSIM] Singapore 2GB/Day 6 Days (60-Day Validity),DAILY_PACK,SG,6.14,6,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-5D/60D-30GB,[eSIM] China 30GB/5 Days (60-Day Validity),DATA_PACK,CN,20.12,5,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-1D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 1 Day (60-Day Validity),DAILY_PACK,HK|MO,1.46,1,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-30D/60D-1GB,[eSIM] Vietnam 1GB/Day 30 Days (60-Day Validity),DAILY_PACK,VN,20.84,30,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-15D/60D-10GB,[eSIM] China 10GB/15 Days (60-Day Validity),DATA_PACK,CN,8.9,15,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-20D/60D-2GB,[eSIM] Singapore 2GB/Day 20 Days (60-Day Validity),DAILY_PACK,SG,18.84,20,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-8D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 8 Days (60-Day Validity),DAILY_PACK,HK|MO,10.34,8,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-4D/60D-3GB,[eSIM] China 3GB/Day 4 Days (60-Day Validity),DAILY_PACK,CN,6.62,4,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-5D/60D-3GB,[eSIM] Singapore 3GB/Day 5 Days (60-Day Validity),DAILY_PACK,SG,6.76,5,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-20D/60D-2GB,[eSIM] China 2GB/Day 20 Days (60-Day Validity),DAILY_PACK,CN,22.9,20,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-1GB,[eSIM] Singapore 1GB/10 Days (60-Day Validity),DATA_PACK,SG,1.68,10,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-10GB,[eSIM] Singapore 10GB/10 Days (60-Day Validity),DATA_PACK,SG,6.38,10,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-50GB,[eSIM] Hong Kong & Macau 50GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,22.58,5,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-6D/60D-3GB,[eSIM] Vietnam 3GB/Day 6 Days (60-Day Validity),DAILY_PACK,VN,10.62,6,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-3GB,[eSIM] Vietnam 3GB/15 Days (60-Day Validity),DATA_PACK,VN,4.16,15,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-5D/60D-30GB,[eSIM] Hong Kong & Macau 30GB/5 Days (60-Day Validity),DATA_PACK,HK|MO,13.96,5,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-4D/60D-2GB,[eSIM] Vietnam 2GB/Day 4 Days (60-Day Validity),DAILY_PACK,VN,5.56,4,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-21D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/Day 21 Days (60-Day Validity),DAILY_PACK,HK|MO,26.24,21,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-5D/60D-10GB,[eSIM] Thailand 10GB/5 Days (60-Day Validity),DATA_PACK,TH,5.48,5,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-12D/60D-3GB,[eSIM] Singapore 3GB/Day 12 Days (60-Day Validity),DAILY_PACK,SG,16.22,12,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-1D/60D-1GB,[eSIM] Singapore 1GB/Day 1 Day (60-Day Validity),DAILY_PACK,SG,0.78,1,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-30D/60D-50GB,[eSIM] Thailand 50GB/30 Days (60-Day Validity),DATA_PACK,TH,29.48,30,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-23D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 23 Days (60-Day Validity),DAILY_PACK,HK|MO,47.78,23,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-15D/60D-3GB,[eSIM] Hong Kong & Macau 3GB/15 Days (60-Day Validity),DATA_PACK,HK|MO,2.84,15,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-15D/60D-30GB,[eSIM] Vietnam 30GB/15 Days (60-Day Validity),DATA_PACK,VN,25.26,15,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-1GB,[eSIM] Vietnam 1GB/10 Days (60-Day Validity),DATA_PACK,VN,1.64,10,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-6D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 6 Days (60-Day Validity),DAILY_PACK,SG,12.28,6,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-10GB,[eSIM] China 10GB/7 Days (60-Day Validity),DATA_PACK,CN,7.92,7,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-6D/60D-3GB,[eSIM] Thailand 3GB/Day 6 Days (60-Day Validity),DAILY_PACK,TH,8.36,6,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-6D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 6 Days (60-Day Validity),DAILY_PACK,HK|MO,5.94,6,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-12D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 12 Days (60-Day Validity),DAILY_PACK,TH,24.56,12,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-6D/60D-Unlimited,[eSIM] Vietnam Unlimited/Day 6 Days (60-Day Validity),DAILY_PACK,VN,17.44,6,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-10GB,[eSIM] Vietnam 10GB/10 Days (60-Day Validity),DATA_PACK,VN,9.22,10,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-20D/60D-3GB,[eSIM] Singapore 3GB/Day 20 Days (60-Day Validity),DAILY_PACK,SG,27.02,20,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-12D/60D-3GB,[eSIM] China 3GB/Day 12 Days (60-Day Validity),DAILY_PACK,CN,18.98,12,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-10GB,[eSIM] Singapore 10GB/5 Days (60-Day Validity),DATA_PACK,SG,5.48,5,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-5D/60D-3GB,[eSIM] Vietnam 3GB/5 Days (60-Day Validity),DATA_PACK,VN,3.28,5,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-15D/60D-1GB,[eSIM] Thailand 1GB/15 Days (60-Day Validity),DATA_PACK,TH,1.72,15,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-5GB,[eSIM] Singapore 5GB/10 Days (60-Day Validity),DATA_PACK,SG,3.84,10,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-10D/60D-1GB,[eSIM] Singapore 1GB/Day 10 Days (60-Day Validity),DAILY_PACK,SG,5.74,10,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-3D/60D-30GB,[eSIM] Thailand 30GB/3 Days (60-Day Validity),DATA_PACK,TH,14.74,3,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-11D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 11 Days (60-Day Validity),DAILY_PACK,HK|MO,23.04,11,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-1GB,[eSIM] Singapore 1GB/3 Days (60-Day Validity),DATA_PACK,SG,1.48,3,60,Y,1,GB,,"1GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-2D/60D-3GB,[eSIM] Singapore 3GB/Day 2 Days (60-Day Validity),DAILY_PACK,SG,2.94,2,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-50GB,[eSIM] Vietnam 50GB/7 Days (60-Day Validity),DATA_PACK,VN,34.74,7,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-3GB,[eSIM] Thailand 3GB/7 Days (60-Day Validity),DATA_PACK,TH,2.46,7,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-MQ-T-K7-7D/60D-30GB,[eSIM] China 30GB/7 Days (60-Day Validity),DATA_PACK,CN,21.32,7,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-10D/60D-20GB,[eSIM] Vietnam 20GB/10 Days (60-Day Validity),DATA_PACK,VN,17.3,10,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-30D/60D-50GB,[eSIM] Singapore 50GB/30 Days (60-Day Validity),DATA_PACK,SG,29.48,30,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-22D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 22 Days (60-Day Validity),DAILY_PACK,HK|MO,45.7,22,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-20D/60D-3GB,[eSIM] Vietnam 3GB/Day 20 Days (60-Day Validity),DAILY_PACK,VN,34.1,20,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-15D/60D-50GB,[eSIM] Singapore 50GB/15 Days (60-Day Validity),DATA_PACK,SG,27.84,15,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-7D/60D-1GB,[eSIM] Singapore 1GB/Day 7 Days (60-Day Validity),DAILY_PACK,SG,3.9,7,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-17D/60D-Unlimited,[eSIM] Hong Kong & Macau 100GB/Day 17 Days (60-Day Validity),DAILY_PACK,HK|MO,35.32,17,60,N,,,100GB,"100GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-9D/60D-1GB,[eSIM] China 1GB/Day 9 Days (60-Day Validity),DAILY_PACK,CN,5.76,9,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-3D/60D-20GB,[eSIM] Singapore 20GB/3 Days (60-Day Validity),DATA_PACK,SG,9.82,3,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-30D/60D-unlimited,[eSIM] China Unlimited/Day 30 Days (60-Day Validity),DAILY_PACK,CN,87.76,30,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-8D/60D-3GB,[eSIM] China 3GB/Day 8 Days (60-Day Validity),DAILY_PACK,CN,12.8,8,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-10D/60D-1GB,[eSIM] Vietnam 1GB/Day 10 Days (60-Day Validity),DAILY_PACK,VN,7.46,10,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-30GB,[eSIM] Vietnam 30GB/30 Days (60-Day Validity),DATA_PACK,VN,26.28,30,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-20D/60D-1GB,[eSIM] Thailand 1GB/Day 20 Days (60-Day Validity),DAILY_PACK,TH,11.14,20,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-2D/60D-1GB,[eSIM] Singapore 1GB/Day 2 Days (60-Day Validity),DAILY_PACK,SG,1.4,2,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-20D/60D-1GB,[eSIM] Singapore 1GB/Day 20 Days (60-Day Validity),DAILY_PACK,SG,11.14,20,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-19D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 19 Days (60-Day Validity),DAILY_PACK,HK|MO,17.2,19,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-8D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 8 Days (60-Day Validity),DAILY_PACK,SG,16.38,8,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-25D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 25 Days (60-Day Validity),DAILY_PACK,HK|MO,12.94,25,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-12D/60D-3GB,[eSIM] Thailand 3GB/Day 12 Days (60-Day Validity),DAILY_PACK,TH,16.22,12,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-20GB,[eSIM] Thailand 20GB/10 Days (60-Day Validity),DATA_PACK,TH,11.46,10,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-14D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 14 Days (60-Day Validity),DAILY_PACK,HK|MO,7.24,14,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-8D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 8 Days (60-Day Validity),DAILY_PACK,TH,16.38,8,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-10D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 10 Days (60-Day Validity),DAILY_PACK,HK|MO,9.48,10,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-30D/60D-5GB,[eSIM] Vietnam 5GB/30 Days (60-Day Validity),DATA_PACK,VN,6.32,30,60,Y,5,GB,,"5GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-20GB,[eSIM] Thailand 20GB/7 Days (60-Day Validity),DATA_PACK,TH,10.64,7,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-1D/60D-unlimited,[eSIM] China Unlimited/Day 1 Day (60-Day Validity),DAILY_PACK,CN,3.42,1,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-2D/60D-2GB,[eSIM] Hong Kong & Macau 2GB/Day 2 Days (60-Day Validity),DAILY_PACK,HK|MO,2.24,2,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-10D/60D-3GB,[eSIM] Singapore 3GB/10 Days (60-Day Validity),DATA_PACK,SG,2.62,10,60,Y,3,GB,,"3GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-7D/60D-10GB,[eSIM] Thailand 10GB/7 Days (60-Day Validity),DATA_PACK,TH,5.9,7,60,Y,10,GB,,"10GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-ab2-D-30D/60D-Unlimited,[eSIM] Singapore Unlimited/Day 30 Days (60-Day Validity),DAILY_PACK,SG,61.42,30,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-5D/60D-Unlimited,[eSIM] Thailand Unlimited/Day 5 Days (60-Day Validity),DAILY_PACK,TH,10.24,5,60,N,,,,Unlimited data every day,AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-2D/60D-3GB,[eSIM] Thailand 3GB/Day 2 Days (60-Day Validity),DAILY_PACK,TH,2.94,2,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-5D/60D-50GB,[eSIM] Singapore 50GB/5 Days (60-Day Validity),DATA_PACK,SG,23.74,5,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0058-ES-AU-T-ab2-7D/60D-50GB,[eSIM] Singapore 50GB/7 Days (60-Day Validity),DATA_PACK,SG,24.98,7,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-ab2-D-20D/60D-3GB,[eSIM] Thailand 3GB/Day 20 Days (60-Day Validity),DAILY_PACK,TH,27.02,20,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0047-ES-AU-K7-MQ-D-12D/60D-2GB,[eSIM] China 2GB/Day 12 Days (60-Day Validity),DAILY_PACK,CN,14.02,12,60,N,,,2GB,"2GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-K7-D-4D/60D-3GB,[eSIM] Vietnam 3GB/Day 4 Days (60-Day Validity),DAILY_PACK,VN,7.08,4,60,N,,,3GB,"3GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-30GB,[eSIM] Thailand 30GB/10 Days (60-Day Validity),DATA_PACK,TH,17.2,10,60,Y,30,GB,,"30GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-T-ab2-10D/60D-20GB,[eSIM] Hong Kong & Macau 20GB/10 Days (60-Day Validity),DATA_PACK,HK|MO,11.64,10,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0136-ES-AU-ab2-D-21D/60D-1GB,[eSIM] Hong Kong & Macau 1GB/Day 21 Days (60-Day Validity),DAILY_PACK,HK|MO,10.86,21,60,N,,,1GB,"1GB high-speed data per day, then reduced speed",AUTO_ACTIVATE
+A-0093-ES-AU-T-K7-7D/60D-20GB,[eSIM] Vietnam 20GB/7 Days (60-Day Validity),DATA_PACK,VN,16.42,7,60,Y,20,GB,,"20GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
+A-0021-ES-AU-T-ab2-10D/60D-50GB,[eSIM] Thailand 50GB/10 Days (60-Day Validity),DATA_PACK,TH,26.86,10,60,Y,50,GB,,"50GB high-speed data in total, valid until used up or expired",AUTO_ACTIVATE
