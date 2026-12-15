@@ -109,9 +109,14 @@ describe('price overrides', () => {
     expect(failed.listing.lastSyncError).toMatch(/simulated outage/);
 
     const listings = (await h.app.inject({ method: 'GET', url: '/admin/listings?channel=SHOPEE', headers: ADMIN })).json();
-    expect(listings.find((l: any) => l.id === v.listingId).priceSyncFailed).toBe(1);
+    const shown = listings.find((l: any) => l.id === v.listingId);
+    expect(shown.priceSyncFailed).toBe(1);
+    expect(shown.failedPricePushes).toEqual([{ variationId: v.id, sku: v.sellerSku, priceMyr: '19.00' }]);
+    expect(shown.lastSyncError).toMatch(/simulated outage/);
 
     await h.work(); // the retry, scheduled with backoff
+    const after = (await h.app.inject({ method: 'GET', url: '/admin/listings?channel=SHOPEE', headers: ADMIN })).json();
+    expect(after.find((l: any) => l.id === v.listingId)).toMatchObject({ priceSyncFailed: 0, failedPricePushes: [], lastSyncError: null });
     const ok = await variation('SHOPEE');
     expect(ok.priceSyncStatus).toBe('SYNCED');
     expect(ok.platformPriceMyr!.toFixed(2)).toBe('19.00');

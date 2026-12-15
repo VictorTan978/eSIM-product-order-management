@@ -166,10 +166,11 @@ export function buildApp(ctx: AppContext): FastifyInstance {
     const listings = await db.listing.findMany({
       where: { channel: q.channel },
       orderBy: { sortOrder: 'asc' },
-      include: { variations: { select: { effectivePriceMyr: true, priceSyncStatus: true } } },
+      include: { variations: { select: { id: true, sellerSku: true, effectivePriceMyr: true, priceSyncStatus: true } } },
     });
     return listings.map((l) => {
       const prices = l.variations.map((v) => Number(v.effectivePriceMyr));
+      const failed = l.variations.filter((v) => v.priceSyncStatus === 'FAILED');
       return {
         id: l.id,
         title: l.title,
@@ -182,7 +183,10 @@ export function buildApp(ctx: AppContext): FastifyInstance {
         minPriceMyr: Math.min(...prices).toFixed(2),
         maxPriceMyr: Math.max(...prices).toFixed(2),
         priceRatio: (Math.max(...prices) / Math.min(...prices)).toFixed(2),
-        priceSyncFailed: l.variations.filter((v) => v.priceSyncStatus === 'FAILED').length,
+        priceSyncFailed: failed.length,
+        failedPricePushes: failed.map((v) => ({ variationId: v.id, sku: v.sellerSku, priceMyr: v.effectivePriceMyr.toFixed(2) })),
+        // the stored error outlives a successful retry: only show it while a push is still failing
+        lastSyncError: failed.length > 0 ? l.lastSyncError : null,
       };
     });
   });

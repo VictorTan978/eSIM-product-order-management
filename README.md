@@ -435,7 +435,7 @@ Lazada push / poll ───┘                                                 
 - **Pushes to Shopee and Lazada** go through a `PUSH_PRICE` job, deduplicated per variation:
   - The job sends the **current** price when it runs, so two quick edits send only the latest.
   - If the price changes while a push is in flight, the newer one is pushed right after (`priceVersion` check).
-  - A failed push shows as `priceSyncStatus = FAILED` and `lastSyncError` in `GET /admin/listings`, and is retried with backoff.
+  - A failed push is marked `FAILED` and retried with backoff. Until it succeeds, `GET /admin/listings` shows the SKU under `failedPricePushes` and the platform's error in `lastSyncError`.
 - **Pricing config.** `POST /admin/pricing-config` creates a new version and recomputes every price that has no override.
 - **Catalogue sync.** `POST /admin/catalogue/sync` re-reads the catalogue and reprices products whose cost changed.
   - If a new cost makes a Shopee listing break 7×, the listing is marked `VIOLATED` and its pushes are `HELD`.
@@ -631,7 +631,7 @@ Admin and report routes need the `x-admin-key` header; `x-admin-user` records wh
 | GET | `/esims/:unitId/qr` | QR / LPA. `410` if refunded, `409` if not issued yet |
 | POST | `/orders/:id/refund-requests` | website buyer refund request `{unitIds, requestId, reason?}` → suggested amounts |
 | POST | `/webhooks/provider`, `/webhooks/shopee`, `/webhooks/lazada` | signed webhooks / pushes |
-| GET | `/admin/listings?channel=` | listings with SKU count, price range, ratio, sync failures, constraint status |
+| GET | `/admin/listings?channel=` | listings with SKU count, price range, ratio, failed price pushes with the error, constraint status |
 | PUT | `/admin/variations/:id/price` | price override `{priceMyr}` (or `null` to clear) |
 | POST | `/admin/pricing-config` | new markup / FX version |
 | POST | `/admin/catalogue/sync` | re-read the catalogue, reprice, re-validate |
