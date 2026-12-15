@@ -52,8 +52,47 @@ describe('suggestBuyerRefund (website policy)', () => {
     expect(s.amountMyr.toFixed(2)).toBe('0.00');
   });
 
-  it('refuses an already refunded unit', () => {
-    expect(() => suggestBuyerRefund({ ...base, unitStatus: 'REFUNDED' })).toThrow();
+  it('refuses an already refunded or cancelled unit', () => {
+    expect(() => suggestBuyerRefund({ ...base, unitStatus: 'REFUNDED' })).toThrow(/already refunded/);
+    expect(() => suggestBuyerRefund({ ...base, unitStatus: 'CANCELLED' })).toThrow(/already cancelled/);
+  });
+
+  it('case 1: issued but not delivered yet, or provider status unknown -> full refund', () => {
+    expect(suggestBuyerRefund({ ...base, unitStatus: 'ISSUED' }).amountMyr.toFixed(2)).toBe('30.00');
+    expect(suggestBuyerRefund({ ...base, providerStatus: null })).toMatchObject({ usage: 'UNUSED', needsAdminReview: false });
+  });
+
+  it.each([
+    // a started day counts as a used day
+    { daysUsed: 0.01, left: 9, amount: '27.00' },
+    { daysUsed: 1, left: 9, amount: '27.00' },
+    { daysUsed: 1.01, left: 8, amount: '24.00' },
+    { daysUsed: 9, left: 1, amount: '3.00' },
+    { daysUsed: 9.5, left: 0, amount: '0.00' },
+  ])('case 2: 10-day pass, $daysUsed days used -> $left days left, RM $amount', ({ daysUsed, left, amount }) => {
+    const s = suggestBuyerRefund({ ...base, providerStatus: 'INUSE', daysUsed });
+    expect(s.amountMyr.toFixed(2)).toBe(amount);
+    expect(s.rule).toBe(`${left} of 10 days left`);
+  });
+
+  it('case 2: data plan with little data used is limited by the days left', () => {
+    const s = suggestBuyerRefund({ ...base, productType: 'DATA_PACK', providerStatus: 'INUSE', daysUsed: 8, dataUsedFraction: 0.1 });
+    expect(s.amountMyr.toFixed(2)).toBe('6.00'); // 20% days left < 90% data left
+    expect(s.rule).toBe('2 of 10 days left');
+  });
+
+  it('case 2: data used beyond the allowance -> nothing, never negative', () => {
+    const s = suggestBuyerRefund({ ...base, productType: 'DATA_PACK', providerStatus: 'INUSE', daysUsed: 1, dataUsedFraction: 1.2 });
+    expect(s.amountMyr.toFixed(2)).toBe('0.00');
+  });
+
+  it('a fraction of a sen is rounded down', () => {
+    const s = suggestBuyerRefund({ ...base, unitPaidMyr: '10.00', usageDays: 3, providerStatus: 'INUSE', daysUsed: 1 });
+    expect(s.amountMyr.toFixed(2)).toBe('6.66'); // 2/3 of 10.00
+  });
+
+  it('terminated by the provider -> nothing', () => {
+    expect(suggestBuyerRefund({ ...base, providerStatus: 'TERMINATION' }).amountMyr.toFixed(2)).toBe('0.00');
   });
 });
 
@@ -73,6 +112,19 @@ describe('pickUnitsToRefund (Shopee gives item + quantity, not eSIMs)', () => {
   it('never picks refunded units or units in another refund', () => {
     expect(() => pickUnitsToRefund(units, 4)).toThrow(/only 3/);
   });
+  it('case 3: equal eSIMs are picked in order, so the choice is always the same', () => {
+    const same = ['u1', 'u2', 'u3'].map((id) => ({ id, status: 'DELIVERED', providerStatus: 'NOTACTIVE', inActiveRefund: false }));
+    expect(pickUnitsToRefund(same, 1)).toEqual(['u1']);
+    expect(pickUnitsToRefund(same, 3)).toEqual(['u1', 'u2', 'u3']);
+  });
+  it('failed first, then issued but not delivered, then delivered', () => {
+    const mixed = [
+      { id: 'delivered', status: 'DELIVERED', providerStatus: 'NOTACTIVE', inActiveRefund: false },
+      { id: 'issued', status: 'ISSUED', providerStatus: 'NOTACTIVE', inActiveRefund: false },
+      { id: 'failed', status: 'FAILED', providerStatus: null, inActiveRefund: false },
+    ];
+    expect(pickUnitsToRefund(mixed, 3)).toEqual(['failed', 'issued', 'delivered']);
+  });
 });
 
 describe('allocate (split a platform refund over eSIMs by price)', () => {
@@ -82,5 +134,12 @@ describe('allocate (split a platform refund over eSIMs by price)', () => {
   });
   it('weights by price', () => {
     expect(allocate('40.00', ['10', '30']).map((d) => d.toFixed(2))).toEqual(['10.00', '30.00']);
+  });
+  it('one eSIM gets everything; no eSIMs gives nothing', () => {
+    expect(allocate('17.28', ['17.28']).map((d) => d.toFixed(2))).toEqual(['17.28']);
+    expect(allocate('17.28', [])).toEqual([]);
+  });
+  it('free eSIMs (price 0) still keep the exact total', () => {
+    expect(allocate('5.00', ['0', '0']).map((d) => d.toFixed(2))).toEqual(['0.00', '5.00']);
   });
 });

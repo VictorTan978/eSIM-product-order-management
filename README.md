@@ -11,7 +11,7 @@ A TypeScript + Prisma backend that does six things:
 
 The brief is in [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md) and the provider API in [docs/provider-api.md](docs/provider-api.md).
 
-**What is here:** an HTTP API (Fastify), a background job worker, a seed, scripts, and 195 tests (unit + integration against a real Postgres). There is no UI, which the brief allows.
+**What is here:** an HTTP API (Fastify), a background job worker, a seed, scripts, and 240 tests (unit + integration against a real Postgres). There is no UI, which the brief allows.
 
 **External systems:** no live credentials exist for the provider, Shopee or Lazada. Each one therefore has a real signed HTTP client written to its docs, plus an in-process **fake** used by the seed, the demo and the tests.
 
@@ -25,7 +25,7 @@ The brief is in [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md) and the provider API in
 | **Database structure** | [§3](#3-database-structure) | [schema.prisma](prisma/schema.prisma) | "Database constraints" tests in [profit.test.ts](tests/integration/profit.test.ts) |
 | **2. Pricing** | [§5](#5-pricing) | [src/pricing](src/pricing) | [pricing.test.ts](tests/integration/pricing.test.ts) |
 | **3. Orders** | [§4](#4-orders-idempotency-and-fulfilment) | [src/orders](src/orders), [src/channels](src/channels), [src/provider](src/provider) | `npm run demo`, [orders.test.ts](tests/integration/orders.test.ts) |
-| **4. Refunds** | [§6](#6-refunds) | [src/refunds](src/refunds) | `npm run demo`, [refunds.test.ts](tests/integration/refunds.test.ts) |
+| **4. Refunds** | [§6](#6-refunds) | [src/refunds](src/refunds) | `npm run demo`, [refunds.test.ts](tests/integration/refunds.test.ts) (#21: 3 cases × 3 channels), [refund-policy.test.ts](tests/unit/refund-policy.test.ts), [marketplace-refunds.test.ts](tests/unit/marketplace-refunds.test.ts) |
 | **5. Profit** | [§7](#7-profit-and-reports) | [src/finance](src/finance) | `npm run demo`, [profit.test.ts](tests/integration/profit.test.ts) |
 | **6. Report** | [§7](#reports) | [reports.ts](src/finance/reports.ts) | `npm run report` |
 
@@ -526,9 +526,9 @@ Both are available as `GET /reports/…` and `npm run report`.
 ## 8. Tests
 
 ```bash
-npm test                  # everything (195 tests, ~15 s)
-npm run test:unit         # 123 tests, no database, milliseconds
-npm run test:integration  # 72 scenario tests against the Docker Postgres (schema "test")
+npm test                  # everything (240 tests, ~15 s)
+npm run test:unit         # 155 tests, no database, milliseconds
+npm run test:integration  # 85 scenario tests against the Docker Postgres (schema "test")
 ```
 
 The tests come in two layers, as planned.
@@ -546,7 +546,10 @@ Unit tests check single functions with normal, edge and bad input. They are in `
   - Shopee and Lazada request and push signatures.
 - **Provider client:** response classification.
 - **Order model:** `channelOrderNo`, unit expansion, and the full state-machine table.
-- **Refund policy.**
+- **Refunds:**
+  - the website suggestion day by day, its limits and rounding;
+  - which eSIM is picked for a partial refund, and how a platform's amount is split;
+  - how the real Shopee and Lazada clients read each refund status and accept a refund (only the network is replaced).
 
 ### Integration tests
 
@@ -574,6 +577,8 @@ Integration tests are production scenarios run through the real HTTP layer (`fas
 | 18 | Price edited twice quickly, edited mid-push, marketplace down, 7× override refused with range | pricing |
 | 19 | Catalogue cost change breaks 7× → listing flagged, Shopee push held, Lazada updated; restored | pricing |
 | 20 | Profit: website, Shopee escrow (with a refund, not counted twice), Lazada transactions, reports | profit |
+| 21 | The brief's 3 refund cases (before activation, after use, 1 of 3) on **each** of the 3 channels: 9 tests | refunds |
+| 22 | Shopee / Lazada rejects a refund, or is down when the admin approves → the eSIM keeps working | refunds |
 | – | Database constraints: second live attempt, CHECKs, duplicate order, product twice on a channel | profit |
 
 **Bugs these tests found:**

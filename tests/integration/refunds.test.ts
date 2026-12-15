@@ -1,4 +1,4 @@
-import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { ChannelRefund, MarketplaceChannel } from '../../src/channels/types.js';
 import { syncChannelOrder } from '../../src/channels/orderSync.js';
 import { drain } from '../../src/jobs/worker.js';
@@ -399,5 +399,103 @@ describe('#17 cancellations and refund pushes replayed', () => {
     expect(await h.db.refundItem.count()).toBe(1);
     const settlementLines = await h.db.settlementLine.findMany({ where: { type: 'REFUND' } });
     expect(settlementLines).toHaveLength(1); // the buyer refund is taken off revenue once
+  });
+});
+
+// ───────────────────────────── the brief's 3 cases on every channel ─────────────────────────────
+
+describe('#21 the 3 refund cases in the brief, on every channel', () => {
+  const CASES = [
+    { name: 'before activation', quantity: 1, used: false, creditUsd: '2.88', creditMyr: '11.52' },
+    { name: 'after a few days of use', quantity: 1, used: true, creditUsd: '1.00', creditMyr: '4.00' },
+    { name: 'partial: 1 of 3 eSIMs', quantity: 3, used: false, creditUsd: '2.88', creditMyr: '11.52' },
+  ];
+  const all = (['WEBSITE', 'SHOPEE', 'LAZADA'] as const).flatMap((channel) => CASES.map((c) => ({ channel, ...c })));
+
+  it.each(all)('$channel, $name', async ({ channel, quantity, used, creditUsd, creditMyr }) => {
+    const externalOrderId = `${channel}-CASE`;
+    const { orderId, units } =
+      channel === 'WEBSITE'
+        ? await deliveredWebsiteOrder(DAY_PASS, quantity)
+        : await deliveredMarketplaceOrder(channel, externalOrderId, DAY_PASS, quantity).then((o) => ({ orderId: o.order.id, units: o.units }));
+    expect(units.map((u) => u.status)).toEqual(Array(quantity).fill('DELIVERED'));
+    const [target, ...others] = units;
+    const key = target!.attempts[0]!.idempotencyKey;
+    if (used) {
+      await h.providerWebhook(h.fakes.provider.setUsage(key, 'INUSE', 300, 1.5)); // day 2 of 4
+      await h.work();
+    }
+
+    // the request: from our website, or pushed by the marketplace with its own refund amount
+    let expectedMyr = used ? '8.64' : '17.28'; // website: 2 of 4 days left, or everything
+    if (channel === 'WEBSITE') {
+      expect((await requestRefund(orderId, [target!.id])).body.buyerRefundMyr).toBe(expectedMyr);
+    } else {
+      expectedMyr = '9.00';
+      const fake = channel === 'SHOPEE' ? h.fakes.shopee : h.fakes.lazada;
+      const ids = channel === 'LAZADA' ? [target!.externalOrderItemId!] : [];
+      fake.putRefund(channelRefund({ externalRefundId: 'CASE-1', externalOrderId, refundAmountMyr: expectedMyr, items: [{ sellerSku: DAY_PASS, quantity: 1, externalOrderItemIds: ids }] }));
+      expect((await h.push(channel, fake.refundPush('CASE-1', externalOrderId, 'REQUESTED'))).status).toBe(200);
+      await h.work();
+    }
+    const refund = await h.db.refund.findFirstOrThrow({ where: { orderId }, include: { items: true } });
+    expect(refund.items.map((i) => i.esimUnitId)).toEqual([target!.id]);
+    expect(refund.items[0]!.usageAtRefund).toBe(used ? 'PARTIALLY_USED' : 'UNUSED');
+
+    // the admin approves, then records what the provider credited
+    expect((await post(`/admin/refunds/${refund.id}/approve`)).status).toBe(200);
+    expect((await post(`/admin/refund-items/${refund.items[0]!.id}/provider-credit`, { creditUsd })).status).toBe(200);
+
+    // only the refunded eSIM disappears
+    expect(await qrStatus(target!.id)).toBe(410);
+    for (const u of others) expect(await qrStatus(u.id)).toBe(200);
+    expect((await unitsOf(h.db, orderId)).map((u) => u.status)).toEqual(['REFUNDED', ...others.map(() => 'DELIVERED')]);
+    expect(h.fakes.provider.orders.get(key)!.orderStatus).toBe(used ? 'TERMINATION' : 'NOTACTIVE');
+
+    // the buyer's and the provider's money are kept apart, and both reach the profit
+    const item = await h.db.refundItem.findUniqueOrThrow({ where: { id: refund.items[0]!.id } });
+    expect(item.buyerAmountMyr.toFixed(2)).toBe(expectedMyr);
+    expect(item.providerCreditUsd!.toFixed(2)).toBe(creditUsd);
+    expect((await h.db.refund.findUniqueOrThrow({ where: { id: refund.id } })).status).toBe('COMPLETED');
+    expect(await profit(orderId)).toMatchObject({ buyerRefundMyr: expectedMyr, providerCreditMyr: creditMyr, costMyr: (11.52 * quantity).toFixed(2) });
+  });
+});
+
+describe('#22 a marketplace refund that does not go through', () => {
+  async function pendingRefund(channel: MarketplaceChannel) {
+    const { order, units } = await deliveredMarketplaceOrder(channel, 'MKT-1', DAY_PASS, 1);
+    const fake = channel === 'SHOPEE' ? h.fakes.shopee : h.fakes.lazada;
+    const ids = channel === 'LAZADA' ? [units[0]!.externalOrderItemId!] : [];
+    const update = async (state: ChannelRefund['state'], at: number) => {
+      fake.putRefund(channelRefund({ externalRefundId: 'RF-1', externalOrderId: 'MKT-1', state, items: [{ sellerSku: DAY_PASS, quantity: 1, externalOrderItemIds: ids }] }));
+      await h.push(channel, fake.refundPush('RF-1', 'MKT-1', state, at));
+      await h.work();
+    };
+    await update('REQUESTED', 1_800_000_000);
+    const refund = await h.db.refund.findFirstOrThrow();
+    expect(refund.status).toBe('REQUESTED');
+    return { order, unitId: units[0]!.id, fake, update, refund };
+  }
+
+  it.each(['SHOPEE', 'LAZADA'] as const)('%s rejects the request: the eSIM keeps working and can be refunded later', async (channel) => {
+    const { order, unitId, update, refund } = await pendingRefund(channel);
+    await update('REJECTED', 1_800_000_100);
+    expect((await h.db.refund.findUniqueOrThrow({ where: { id: refund.id } })).status).toBe('REJECTED');
+    expect(await qrStatus(unitId)).toBe(200);
+    expect((await profit(order.id)).buyerRefundMyr).toBe('0.00');
+    expect(await h.db.refundItem.count({ where: { activeUnitId: unitId } })).toBe(0); // free for a new refund
+  });
+
+  it.each(['SHOPEE', 'LAZADA'] as const)('%s is down when the admin approves: nothing changes, and approving again works', async (channel) => {
+    const { unitId, fake, refund } = await pendingRefund(channel);
+    const outage = vi.spyOn(fake, 'acceptRefund').mockRejectedValueOnce(new Error('platform down'));
+    expect((await post(`/admin/refunds/${refund.id}/approve`)).status).toBeGreaterThanOrEqual(500);
+    expect((await h.db.refund.findUniqueOrThrow({ where: { id: refund.id } })).status).toBe('REQUESTED');
+    expect(await qrStatus(unitId)).toBe(200); // the buyer was not refunded, so the eSIM must still work
+    outage.mockRestore();
+
+    expect((await post(`/admin/refunds/${refund.id}/approve`)).status).toBe(200);
+    expect(fake.acceptedRefunds).toEqual(['RF-1']);
+    expect(await qrStatus(unitId)).toBe(410);
   });
 });
