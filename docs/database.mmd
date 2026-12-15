@@ -1,0 +1,21 @@
+erDiagram
+  Destination ||--o{ ProviderProduct : has
+  ProviderProduct ||--o{ ProviderProductSnapshot : "history"
+  CatalogSyncRun ||--o{ ProviderProductSnapshot : records
+  Destination ||--o{ Listing : "sold in"
+  Listing ||--|{ ListingTier : "2 tiers"
+  ListingTier ||--|{ ListingTierOption : options
+  Listing ||--|{ Variation : has
+  ListingTierOption ||--o{ Variation : "tier 1 / tier 2"
+  ProviderProduct ||--o{ Variation : "sold as (1 per channel)"
+  PricingConfig ||--o{ Variation : "priced with"
+  Order ||--|{ OrderItem : lines
+  OrderItem }o--|| Variation : "sold"
+  OrderItem ||--|{ EsimUnit : "1 per quantity"
+  EsimUnit ||--o{ ProviderOrder : "purchase attempts"
+  EsimUnit |o--o| ProviderOrder : "issued by"
+  Order ||--o{ Refund : has
+  Refund ||--|{ RefundItem : "1 per eSIM"
+  RefundItem }o--|| EsimUnit : refunds
+  Order ||--o| OrderSettlement : "what the channel pays"
+  OrderSettlement ||--|{ SettlementLine : lines

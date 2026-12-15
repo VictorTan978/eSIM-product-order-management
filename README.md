@@ -17,6 +17,22 @@ The brief is in [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md) and the provider API in
 
 ---
 
+## Reviewer guide: where each requirement is
+
+| Requirement | Explained in | Code | Proof |
+|---|---|---|---|
+| **1. Listings** | [§2](#2-listing-grouping) | [src/grouping](src/grouping) | `npm run listings:print`, [grouping.test.ts](tests/unit/grouping.test.ts), [constraints.test.ts](tests/unit/constraints.test.ts) |
+| **Database structure** | [§3](#3-database-structure) | [schema.prisma](prisma/schema.prisma) | "Database constraints" tests in [profit.test.ts](tests/integration/profit.test.ts) |
+| **2. Pricing** | [§5](#5-pricing) | [src/pricing](src/pricing) | [pricing.test.ts](tests/integration/pricing.test.ts) |
+| **3. Orders** | [§4](#4-orders-idempotency-and-fulfilment) | [src/orders](src/orders), [src/channels](src/channels), [src/provider](src/provider) | `npm run demo`, [orders.test.ts](tests/integration/orders.test.ts) |
+| **4. Refunds** | [§6](#6-refunds) | [src/refunds](src/refunds) | `npm run demo`, [refunds.test.ts](tests/integration/refunds.test.ts) |
+| **5. Profit** | [§7](#7-profit-and-reports) | [src/finance](src/finance) | `npm run demo`, [profit.test.ts](tests/integration/profit.test.ts) |
+| **6. Report** | [§7](#reports) | [reports.ts](src/finance/reports.ts) | `npm run report` |
+
+**Short on time?** Run the [quick start](#1-quick-start-clean-machine), then `npm run demo`: one Shopee order goes through purchase, duplicate webhooks, a partial refund and profit. Then read §2 and §3.
+
+---
+
 ## Contents
 
 1. [Quick start](#1-quick-start-clean-machine)
@@ -259,7 +275,7 @@ Largest listing: 45 SKUs · widest price range: 50.38× · limit violations: 0
 Every variation gets a readable seller SKU, and it is the same on every channel:
 
 - `CN-D-1GB-4D`: China, day pass, 1GB per day, 4 days
-- `HK-MO-D-UNL-30D`
+- `HK-MO-D-100GB-30D`: Hong Kong & Macau, day pass, 100GB per day, 30 days (true unlimited passes use `UNL`, e.g. `CN-D-UNL-30D`)
 - `TH-P-10GB-7D`: Thailand, data plan, 10GB, 7 days
 
 Marketplace orders are matched to products by this SKU.
@@ -280,28 +296,9 @@ Prisma cannot express two things, so they are hand-written SQL in [prisma/migrat
 
 CI runs `prisma migrate diff --exit-code` to prove that the schema and migrations agree. A later `prisma migrate dev` therefore never drops these.
 
-```mermaid
-erDiagram
-  Destination ||--o{ ProviderProduct : has
-  ProviderProduct ||--o{ ProviderProductSnapshot : "history"
-  CatalogSyncRun ||--o{ ProviderProductSnapshot : records
-  Listing ||--|{ ListingTier : "2 tiers"
-  ListingTier ||--|{ ListingTierOption : options
-  Listing ||--|{ Variation : has
-  ListingTierOption ||--o{ Variation : "tier 1 / tier 2"
-  ProviderProduct ||--o{ Variation : "sold as (1 per channel)"
-  PricingConfig ||--o{ Variation : "priced with"
-  Order ||--|{ OrderItem : lines
-  OrderItem }o--|| Variation : "sold"
-  OrderItem ||--|{ EsimUnit : "1 per quantity"
-  EsimUnit ||--o{ ProviderOrder : "purchase attempts"
-  EsimUnit |o--o| ProviderOrder : "issued by"
-  Order ||--o{ Refund : has
-  Refund ||--|{ RefundItem : "1 per eSIM"
-  RefundItem }o--|| EsimUnit : refunds
-  Order ||--o| OrderSettlement : "what the channel pays"
-  OrderSettlement ||--|{ SettlementLine : lines
-```
+![Database diagram: the main tables and how they relate](docs/database.png)
+
+The picture leaves out four stand-alone tables that nothing links to: `WebhookEvent`, `IdempotencyRecord`, `Job` and `SystemState`. Its source is [docs/database.mmd](docs/database.mmd).
 
 The model is easiest to read in five groups.
 

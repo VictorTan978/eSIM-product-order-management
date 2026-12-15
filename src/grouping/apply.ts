@@ -6,7 +6,7 @@ import type { GroupingResult, ProposedListing } from './algorithm.js';
 
 export const JOB_PUBLISH_LISTING = 'PUBLISH_LISTING';
 
-/** Our SKU code for a product, the same on every channel: CN-D-1GB-4D, HK-MO-D-UNL-30D, TH-P-10GB-7D. */
+/** Our SKU code for a product, the same on every channel: CN-D-1GB-4D, HK-MO-D-100GB-30D, TH-P-10GB-7D. */
 export function sellerSkuFor(p: { destinationCode: string; productType: string; dataLabel: string; usageDays: number }): string {
   const type = p.productType === 'DAILY_PACK' ? 'D' : 'P';
   const data = p.dataLabel === 'Unlimited' ? 'UNL' : p.dataLabel.toUpperCase();
